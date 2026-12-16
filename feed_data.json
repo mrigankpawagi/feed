@@ -1,6 +1,102 @@
 {
-  "lastUpdated": "2026-12-16T01:45:42.700404+00:00",
+  "lastUpdated": "2026-12-16T16:30:26.209019+00:00",
   "articles": [
+    {
+      "feed": "Leonardo de Moura",
+      "title": "Lean Now Ships with Verified Kernels",
+      "link": "https://leodemoura.github.io/blog/2026-10-15-lean-now-ships-with-verified-kernels/",
+      "date": "2026-10-15T00:00:00+00:00",
+      "excerpt": "AI agents are very effective at finding vulnerabilities in our software. This includes the kernel (the proof checker) of the Lean proof assistant. See our two recent postmortems (August 1, August 24). We are strengthening the official kernel, adding new kernels, and building new tools that simplify ",
+      "author": ""
+    },
+    {
+      "feed": "Leonardo de Moura",
+      "title": "Postmortem for the Kernel Soundness Bug Hunt",
+      "link": "https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt/",
+      "date": "2026-08-24T00:00:00+00:00",
+      "excerpt": "This is a follow-up to Postmortem for Kernel Soundness Bug #14576. We describe the kernel soundness bug hunt using OpenAI internal models, the new bugs found, and the actions the Lean FRO is taking to increase trust.",
+      "author": ""
+    },
+    {
+      "feed": "Leonardo de Moura",
+      "title": "Postmortem for Kernel Soundness Bug #14576",
+      "link": "https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/",
+      "date": "2026-08-01T00:00:00+00:00",
+      "excerpt": "A soundness bug in the Lean kernel (#14576) was reported and fixed during the week of July 27. It has had visibility on Zulip and social media (e.g., X, LinkedIn, and Mastodon).",
+      "author": ""
+    },
+    {
+      "feed": "Leonardo de Moura",
+      "title": "Signal Shot: The Platform Is Ready",
+      "link": "https://leodemoura.github.io/blog/2026-4-20-signal-shot-the-platform-is-ready/",
+      "date": "2026-04-20T00:00:00+00:00",
+      "excerpt": "Signal Shot is a public moonshot to verify the Signal protocol and its Rust implementation using Lean. Not the math on paper. The actual code. It is a joint effort of Signal (Rolfe Schmidt), the Beneficial AI Foundation (Max Tegmark), and the Lean FRO. BAIF's launch post is here.",
+      "author": ""
+    },
+    {
+      "feed": "Leonardo de Moura",
+      "title": "Why Lean?",
+      "link": "https://leodemoura.github.io/blog/2026-4-2-why-lean/",
+      "date": "2026-04-02T00:00:00+00:00",
+      "excerpt": "Markus de Medeiros wanted to understand garbled circuits. He had no formal training in cryptography. He spent an afternoon in Lean: a circuit evaluator in functional style, a custom DSL via metaprogramming, OpenSSL bindings via FFI, a correctness proof for his serializer, and a mutable garbling algo",
+      "author": ""
+    },
+    {
+      "feed": "Leonardo de Moura",
+      "title": "Cray Colloquium at the University of Minnesota",
+      "link": "https://leodemoura.github.io/notes/2026-3-28-cray-colloquium-at-the-university-of-minnesota/",
+      "date": "2026-03-28T00:00:00+00:00",
+      "excerpt": "Next Monday, I am giving the Cray Distinguished Colloquium at the University of Minnesota Department of Computer Science & Engineering. The Cray Colloquium Series was founded more than 30 years ago with a donation from Cray Inc. to honor the contributions and legacies of Dr. Seymour Cray. Past speak",
+      "author": ""
+    },
+    {
+      "feed": "Leonardo de Moura",
+      "title": "Who Watches the Provers?",
+      "link": "https://leodemoura.github.io/blog/2026-3-16-who-watches-the-provers/",
+      "date": "2026-03-16T00:00:00+00:00",
+      "excerpt": "In 2026, a skilled researcher using Claude (Opus 4.6), with real-time support from the Rocq development team, found seven kernel bugs in Rocq, a widely used proof assistant. Seven independent paths to proving something false. Rocq is a serious system with decades of foundational work. But even Rocq ",
+      "author": ""
+    },
+    {
+      "feed": "Leonardo de Moura",
+      "title": "This website is now powered by Verso",
+      "link": "https://leodemoura.github.io/notes/2026-3-15-this-website-is-now-powered-by-verso/",
+      "date": "2026-03-15T00:00:00+00:00",
+      "excerpt": "This website is now built with Verso, the documentation tool for Lean. Verso is developed by David Thrane Christiansen at the Lean FRO. It powers the Lean language reference manual, the Lean website, and now this site. The main motivation: Lean code examples in blog posts are type-checked at build t",
+      "author": ""
+    },
+    {
+      "feed": "Leonardo de Moura",
+      "title": "Teaching AI to Make Proof Automation Work",
+      "link": "https://leodemoura.github.io/blog/2026-3-14-teaching-ai-to-make-proof-automation-work/",
+      "date": "2026-03-14T00:00:00+00:00",
+      "excerpt": "Consider this goal: example {α} [CommRing α] [IsCharP α 0] [NoNatZeroDivisors α] (d t d_inv : α) (Δ40 : d * (d + t + d * t) = 0) (Δ41 : d^2 * (d + d * t - 2 * d * t^2 + d * t^4 + d^2 * t^4) = 0) (_ : d * d_inv = 1) : t + 2 * t^2 - t^3 - 2 * t^4 + t^5 = 0 := by grind",
+      "author": ""
+    },
+    {
+      "feed": "Leonardo de Moura",
+      "title": "sym => : interactive mode for scalable verification",
+      "link": "https://leodemoura.github.io/notes/2026-3-13-sym---interactive-mode-for-scalable-verification/",
+      "date": "2026-03-13T00:00:00+00:00",
+      "excerpt": "We are building sym =>, a new interactive tactic mode for writing scalable verification proofs in Lean. It extends grind's interactive mode with tactics from the Sym framework — our infrastructure for symbolic manipulation that achieves linear scaling on verification tasks where traditional approach",
+      "author": ""
+    },
+    {
+      "feed": "Leonardo de Moura",
+      "title": "When AI Writes the World's Software, Who Verifies It?",
+      "link": "https://leodemoura.github.io/blog/2026-2-28-when-ai-writes-the-worlds-software-who-verifies-it/",
+      "date": "2026-02-28T00:00:00+00:00",
+      "excerpt": "Code Metal recently raised $125 million to rewrite defense industry code using AI. Google and Microsoft both report that 25–30% of their new code is AI-generated. AWS used AI to modernize 40 million lines of COBOL for Toyota. Microsoft's CTO predicts that 95% of all code will be AI-generated by 2030",
+      "author": ""
+    },
+    {
+      "feed": "Leonardo de Moura",
+      "title": "Proof Assistants in the Age of AI",
+      "link": "https://leodemoura.github.io/blog/2026-2-18-proof-assistants-in-the-age-of-ai/",
+      "date": "2026-02-18T00:00:00+00:00",
+      "excerpt": "AI is transforming how we write formal proofs. Language models can now generate thousands of lines of verified mathematics with minimal human guidance, and the cost keeps dropping. This is exciting, and it raises a natural question: what role does the choice of proof assistant play when AI is doing ",
+      "author": ""
+    },
     {
       "feed": "Dan Luu",
       "title": "Test/verification technique effectiveness with Astra",
@@ -1026,126 +1122,6 @@
       "author": ""
     },
     {
-      "feed": "Simon Willison",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "date": "2026-12-13T22:16:51+00:00",
-      "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2",
-      "author": ""
-    },
-    {
-      "feed": "Simon Willison",
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "date": "2026-12-09T04:01:29+00:00",
-      "excerpt": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as ",
-      "author": ""
-    },
-    {
-      "feed": "Simon Willison",
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "date": "2026-12-07T21:46:56+00:00",
-      "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new m",
-      "author": ""
-    },
-    {
-      "feed": "Simon Willison",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "date": "2026-11-29T23:58:09+00:00",
-      "excerpt": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point ",
-      "author": ""
-    },
-    {
-      "feed": "Simon Willison",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "date": "2026-11-28T17:45:40+00:00",
-      "excerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely",
-      "author": ""
-    },
-    {
-      "feed": "Simon Willison",
-      "title": "Three LLM inflection points in twelve months",
-      "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-      "date": "2026-11-24T23:02:07+00:00",
-      "excerpt": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going to pull out the major",
-      "author": ""
-    },
-    {
-      "feed": "Simon Willison",
-      "title": "Ladybird's first alpha release",
-      "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
-      "date": "2026-11-23T21:46:35+00:00",
-      "excerpt": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Skia for 2D graphics, f",
-      "author": ""
-    },
-    {
-      "feed": "Simon Willison",
-      "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-      "link": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-      "date": "2026-11-17T16:48:33+00:00",
-      "excerpt": "Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide . I've released a complete rewrite of Datasette Lite using service workers, and it's now almost indistinguishable from the real server-side application. You can now do all of th",
-      "author": ""
-    },
-    {
-      "feed": "Simon Willison",
-      "title": "Locating the source of a mysterious beep with Claude",
-      "link": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
-      "date": "2026-11-09T23:57:21+00:00",
-      "excerpt": "Our house has a box room, full of boxes that we still haven't unpacked from our last move. A couple of weeks ago something in that room started intermittently beeping . The beeps were far enough apart that standing in the room and trying to determine the source of the noise was frustrating, and I re",
-      "author": ""
-    },
-    {
-      "feed": "Simon Willison",
-      "title": "Hide your slop PR descriptions behind <details><summary>",
-      "link": "https://simonwillison.net/2026/Nov/9/details-summary/",
-      "date": "2026-11-09T04:25:05+00:00",
-      "excerpt": "Most of the changes I make to my projects these days come in the form of PRs opened for me by Claude Code or Codex. The PR is my unit of work - I use them to bundle commits together, iterating on them until a feature is complete, document decisions and then merge the finished result. Today's coding ",
-      "author": ""
-    },
-    {
-      "feed": "Simon Willison",
-      "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-      "link": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
-      "date": "2026-11-03T16:29:48+00:00",
-      "excerpt": "Yesterday's hot paper was Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights by Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab. The paper (OK, the authors classify is as a \"blog post\", but it's paper-shaped) found that frontier models, in particular G",
-      "author": ""
-    },
-    {
-      "feed": "Simon Willison",
-      "title": "The U.S. Census Bureau and “Super Intelligence”",
-      "link": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/",
-      "date": "2026-11-02T13:31:26+00:00",
-      "excerpt": "I was reminded today of AI Adoption Rate Trending Down for Large Companies , a chart produced by Apollo Global Management in September 2025, which appeared to show a slowdown in U.S. corporate AI adoption based on numbers collected by the U.S. Census Bureau. At the time I used that chart to demonstr",
-      "author": ""
-    },
-    {
-      "feed": "Simon Willison",
-      "title": "The October inflection point for vibe game development",
-      "link": "https://simonwillison.net/2026/Oct/28/vibe-game-development/",
-      "date": "2026-10-28T13:55:15+00:00",
-      "excerpt": "I've written before about how November 2025 was an inflection point for coding agents - the point where Opus 4.5 and GPT-5.1 crossed a tipping point that meant their respective coding agents became reliable daily drivers for software engineers. I think we've reached a new inflection point in October",
-      "author": ""
-    },
-    {
-      "feed": "Simon Willison",
-      "title": "Battle Drones - a vibe coded RTS with audio-based multiplayer",
-      "link": "https://simonwillison.net/2026/Oct/20/battledrones/",
-      "date": "2026-10-20T19:34:19+00:00",
-      "excerpt": "My latest vibe coded game experiment is a Command & Conquer style RTS (Real Time Strategy) game called Battle Drones ( play it here ). Unlike my previous experiments , this one is actually fun to play . I'm somewhat embarrassed to admit that I got there by telling Claude to \"Make it a LOT more fun\".",
-      "author": ""
-    },
-    {
-      "feed": "Simon Willison",
-      "title": "Hello Python 3.15, goodbye 3.10, and now I can use 3.11",
-      "link": "https://simonwillison.net/2026/Oct/12/python-3-15/",
-      "date": "2026-10-12T18:15:38+00:00",
-      "excerpt": "Python 3.15 is here ! Here's the essential What's new in Python 3.15 guide, this year curated by 3.14 and 3.15 release manager Hugo van Kemenade. As someone who builds open source software that works in every supported Python version, I get to say goodbye to Python 3.10 and start embracing features ",
-      "author": ""
-    },
-    {
       "feed": "Automating Mathematics",
       "title": "Plasmalean",
       "link": "https://siddhartha-gadgil.github.io/automating-mathematics/posts/plasmalean/",
@@ -1394,102 +1370,6 @@
       "author": "Michael Greenberg"
     },
     {
-      "feed": "Leonardo de Moura",
-      "title": "Lean Now Ships with Verified Kernels",
-      "link": "https://leodemoura.github.io/blog/2026-10-15-lean-now-ships-with-verified-kernels/",
-      "date": "2026-10-15T00:00:00+00:00",
-      "excerpt": "AI agents are very effective at finding vulnerabilities in our software. This includes the kernel (the proof checker) of the Lean proof assistant. See our two recent postmortems (August 1, August 24). We are strengthening the official kernel, adding new kernels, and building new tools that simplify ",
-      "author": ""
-    },
-    {
-      "feed": "Leonardo de Moura",
-      "title": "Postmortem for the Kernel Soundness Bug Hunt",
-      "link": "https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt/",
-      "date": "2026-08-24T00:00:00+00:00",
-      "excerpt": "This is a follow-up to Postmortem for Kernel Soundness Bug #14576. We describe the kernel soundness bug hunt using OpenAI internal models, the new bugs found, and the actions the Lean FRO is taking to increase trust.",
-      "author": ""
-    },
-    {
-      "feed": "Leonardo de Moura",
-      "title": "Postmortem for Kernel Soundness Bug #14576",
-      "link": "https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/",
-      "date": "2026-08-01T00:00:00+00:00",
-      "excerpt": "A soundness bug in the Lean kernel (#14576) was reported and fixed during the week of July 27. It has had visibility on Zulip and social media (e.g., X, LinkedIn, and Mastodon).",
-      "author": ""
-    },
-    {
-      "feed": "Leonardo de Moura",
-      "title": "Signal Shot: The Platform Is Ready",
-      "link": "https://leodemoura.github.io/blog/2026-4-20-signal-shot-the-platform-is-ready/",
-      "date": "2026-04-20T00:00:00+00:00",
-      "excerpt": "Signal Shot is a public moonshot to verify the Signal protocol and its Rust implementation using Lean. Not the math on paper. The actual code. It is a joint effort of Signal (Rolfe Schmidt), the Beneficial AI Foundation (Max Tegmark), and the Lean FRO. BAIF's launch post is here.",
-      "author": ""
-    },
-    {
-      "feed": "Leonardo de Moura",
-      "title": "Why Lean?",
-      "link": "https://leodemoura.github.io/blog/2026-4-2-why-lean/",
-      "date": "2026-04-02T00:00:00+00:00",
-      "excerpt": "Markus de Medeiros wanted to understand garbled circuits. He had no formal training in cryptography. He spent an afternoon in Lean: a circuit evaluator in functional style, a custom DSL via metaprogramming, OpenSSL bindings via FFI, a correctness proof for his serializer, and a mutable garbling algo",
-      "author": ""
-    },
-    {
-      "feed": "Leonardo de Moura",
-      "title": "Cray Colloquium at the University of Minnesota",
-      "link": "https://leodemoura.github.io/notes/2026-3-28-cray-colloquium-at-the-university-of-minnesota/",
-      "date": "2026-03-28T00:00:00+00:00",
-      "excerpt": "Next Monday, I am giving the Cray Distinguished Colloquium at the University of Minnesota Department of Computer Science & Engineering. The Cray Colloquium Series was founded more than 30 years ago with a donation from Cray Inc. to honor the contributions and legacies of Dr. Seymour Cray. Past speak",
-      "author": ""
-    },
-    {
-      "feed": "Leonardo de Moura",
-      "title": "Who Watches the Provers?",
-      "link": "https://leodemoura.github.io/blog/2026-3-16-who-watches-the-provers/",
-      "date": "2026-03-16T00:00:00+00:00",
-      "excerpt": "In 2026, a skilled researcher using Claude (Opus 4.6), with real-time support from the Rocq development team, found seven kernel bugs in Rocq, a widely used proof assistant. Seven independent paths to proving something false. Rocq is a serious system with decades of foundational work. But even Rocq ",
-      "author": ""
-    },
-    {
-      "feed": "Leonardo de Moura",
-      "title": "This website is now powered by Verso",
-      "link": "https://leodemoura.github.io/notes/2026-3-15-this-website-is-now-powered-by-verso/",
-      "date": "2026-03-15T00:00:00+00:00",
-      "excerpt": "This website is now built with Verso, the documentation tool for Lean. Verso is developed by David Thrane Christiansen at the Lean FRO. It powers the Lean language reference manual, the Lean website, and now this site. The main motivation: Lean code examples in blog posts are type-checked at build t",
-      "author": ""
-    },
-    {
-      "feed": "Leonardo de Moura",
-      "title": "Teaching AI to Make Proof Automation Work",
-      "link": "https://leodemoura.github.io/blog/2026-3-14-teaching-ai-to-make-proof-automation-work/",
-      "date": "2026-03-14T00:00:00+00:00",
-      "excerpt": "Consider this goal: example {α} [CommRing α] [IsCharP α 0] [NoNatZeroDivisors α] (d t d_inv : α) (Δ40 : d * (d + t + d * t) = 0) (Δ41 : d^2 * (d + d * t - 2 * d * t^2 + d * t^4 + d^2 * t^4) = 0) (_ : d * d_inv = 1) : t + 2 * t^2 - t^3 - 2 * t^4 + t^5 = 0 := by grind",
-      "author": ""
-    },
-    {
-      "feed": "Leonardo de Moura",
-      "title": "sym => : interactive mode for scalable verification",
-      "link": "https://leodemoura.github.io/notes/2026-3-13-sym---interactive-mode-for-scalable-verification/",
-      "date": "2026-03-13T00:00:00+00:00",
-      "excerpt": "We are building sym =>, a new interactive tactic mode for writing scalable verification proofs in Lean. It extends grind's interactive mode with tactics from the Sym framework — our infrastructure for symbolic manipulation that achieves linear scaling on verification tasks where traditional approach",
-      "author": ""
-    },
-    {
-      "feed": "Leonardo de Moura",
-      "title": "When AI Writes the World's Software, Who Verifies It?",
-      "link": "https://leodemoura.github.io/blog/2026-2-28-when-ai-writes-the-worlds-software-who-verifies-it/",
-      "date": "2026-02-28T00:00:00+00:00",
-      "excerpt": "Code Metal recently raised $125 million to rewrite defense industry code using AI. Google and Microsoft both report that 25–30% of their new code is AI-generated. AWS used AI to modernize 40 million lines of COBOL for Toyota. Microsoft's CTO predicts that 95% of all code will be AI-generated by 2030",
-      "author": ""
-    },
-    {
-      "feed": "Leonardo de Moura",
-      "title": "Proof Assistants in the Age of AI",
-      "link": "https://leodemoura.github.io/blog/2026-2-18-proof-assistants-in-the-age-of-ai/",
-      "date": "2026-02-18T00:00:00+00:00",
-      "excerpt": "AI is transforming how we write formal proofs. Language models can now generate thousands of lines of verified mathematics with minimal human guidance, and the cost keeps dropping. This is exciting, and it raises a natural question: what role does the choice of proof assistant play when AI is doing ",
-      "author": ""
-    },
-    {
       "feed": "Experimental History",
       "title": "Life has seven secrets but I can only remember one at a time",
       "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
@@ -1648,6 +1528,318 @@
       "date": "2026-03-17T13:33:13+00:00",
       "excerpt": "photo cred: my dad If they labeled it explicitly, one of the biggest categories on Substack would be called something like, “People Pretending to Be Persecuted”. Browse any genre and you’ll find writers touting their exile from polite society with titles like “DR. BOB’S POLITICALLY INCORRECT HOEDOWN",
       "author": "Adam Mastroianni"
+    },
+    {
+      "feed": "Mike Hicks",
+      "title": "Beyond Penetrate-and-Patch",
+      "link": "https://mhicks.me/blog/beyond-penetrate-and-patch/",
+      "date": "2026-05-05T00:00:00+00:00",
+      "excerpt": "In April, Anthropic announced Claude Mythos Preview alongside Project Glasswing, reporting that the model had identified thousands of high-severity zero-day vulnerabilities across every major operating system and web browser, including a 27-year-old bug in OpenBSD. 1 Days later, Mozilla announced pa",
+      "author": ""
+    },
+    {
+      "feed": "Mike Hicks",
+      "title": "Hello, World: A New Blog",
+      "link": "https://mhicks.me/blog/hello-world/",
+      "date": "2026-03-12T00:00:00+00:00",
+      "excerpt": "Welcome to my blog. After years of inactivity on the blogging front, I feel I have the time and energy to start writing again. The PL Enthusiast will remain where it is, and new thoughts will show up here. What to expect I plan to write about topics I think about in my research and teaching.",
+      "author": ""
+    },
+    {
+      "feed": "Matt Might",
+      "title": "HOWTO: Change your behavior",
+      "link": "http://matt.might.net/articles/how-to-change-your-behavior/",
+      "date": "2024-01-14T12:14:05-06:00",
+      "excerpt": "In theory, behavior change should be easy. At first glance, it seems like you control your behavior. So, if you desire different behavior, why doesn’t your behavior change as instantly as your desire to change it? In short, lasting change of habitual behaviors is a multi-stage process. In 1977, as p",
+      "author": ""
+    },
+    {
+      "feed": "Matt Might",
+      "title": "Hello, Perceptron: An introduction to artificial neural networks",
+      "link": "http://matt.might.net/articles/hello-perceptron/",
+      "date": "2023-05-05T09:05:31-05:00",
+      "excerpt": "Generative AI tools like ChatGPT and Midjournery are able to replicate (and often exceed) human-like performance on tasks like taking exams, generating text and making art. Even to seasoned programmers, their abilities can seem magical. But, obviously, there is no magic. These things are “just” arti",
+      "author": ""
+    },
+    {
+      "feed": "Matt Might",
+      "title": "Make a fun, infinitely replayable game in 5 minutes with GPT-4",
+      "link": "http://matt.might.net/articles/make-a-text-game-with-generative-ai/",
+      "date": "2023-04-01T10:48:44-05:00",
+      "excerpt": "Compared to prior versions, GPT-4 is more capable at writing fiction. Combined with its advances in reasoning, this allows it to maintain a consistent state in a fictional universe as it emulates a text-based adventure game like the classic Zork. In this article, I’ll explain how to convert GPT-4 in",
+      "author": ""
+    },
+    {
+      "feed": "Matt Might",
+      "title": "12 resolutions for programmers",
+      "link": "http://matt.might.net/articles/programmers-resolutions/",
+      "date": "2012-01-03T08:06:54-07:00",
+      "excerpt": "It’s important for programmers to continuously challenge themselves in order to avoid creative and technical stagnation. In the spirit of the new year, back in 2012, I compiled twelve month-sized resolutions to help avoid that stagnation. I’ve updated that list for 2023. Each month is an annually re",
+      "author": ""
+    },
+    {
+      "feed": "Matt Might",
+      "title": "26 programming languages in 25 days, Part 2: Reflections on language design",
+      "link": "http://matt.might.net/articles/26-languages-part2/",
+      "date": "2022-12-31T12:36:56-07:00",
+      "excerpt": "I recently wrote about completing Advent of Code 2022 using a different programming language (or two) every day for 25 days. That note focused on the strategy, tactics and logistics involved in using 26 languages in 25 days without saying much about the languages or the experience itself. Using so m",
+      "author": ""
+    },
+    {
+      "feed": "Matt Might",
+      "title": "26 programming languages in 25 days, Part 1: Strategy, tactics and logistics",
+      "link": "http://matt.might.net/articles/26-languages-part1/",
+      "date": "2022-12-27T16:28:42-07:00",
+      "excerpt": "Since making a sudden leap from computer science to academic medicine about seven years ago, I haven’t programmed as much. I love what I do in medicine and biology, and I love helping patients. But, I have missed programming – and programming languages. Then I came across the Advent of Code on Masto",
+      "author": ""
+    },
+    {
+      "feed": "Matt Might",
+      "title": "HOWTO: Avoid temptation -- why avoiding temptation is harder than you think",
+      "link": "http://matt.might.net/articles/how-to-avoid-temptation/",
+      "date": "2022-11-28T06:16:39-06:00",
+      "excerpt": "The ability to avoid temptation is a modern superpower. With temptation ubiquitous, avoiding it is essential in fighting procrastination; keeping finances healthy; managing diet and weight; boosting productivity; and maintaining healthy relationships. Avoiding temptation hard because before you are ",
+      "author": ""
+    },
+    {
+      "feed": "Matt Might",
+      "title": "HOWTO: Control yourself",
+      "link": "http://matt.might.net/articles/how-to-control-yourself/",
+      "date": "2022-11-01T13:05:08-05:00",
+      "excerpt": "Why is self-control so hard? Even though you have control over what you choose to do, you may find yourself in the puzzling position of regretting the decisions of your prior self. For instance, if you need to lose weight but you bust your calorie budget with that extra piece of cake, you appear to ",
+      "author": ""
+    },
+    {
+      "feed": "Matt Might",
+      "title": "HOWTO: Get tenure",
+      "link": "http://matt.might.net/articles/tenure/",
+      "date": "2015-08-18T10:33:03-06:00",
+      "excerpt": "Even before I got tenure, folks have told me they’re “looking forward to an academic advice post on tenure.” From how to get a Ph.D. to monthly resolutions for grad students , I’ve found it easy to write academic posts on just about every topic. Except this one. I got tenure over a year ago, yet eve",
+      "author": ""
+    },
+    {
+      "feed": "Matt Might",
+      "title": "Counting hash collisions with the birthday paradox",
+      "link": "http://matt.might.net/articles/counting-hash-collisions/",
+      "date": "2015-07-16T23:33:41-04:00",
+      "excerpt": "The birthday paradox observes that in a room of 23 people, the odds that at least two people share a birthday is 50% The same logic that drives matching birthdays also drives the probability that one can find collisions with a hash function. In other words, if you have a uniform hashing function tha",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "date": "2026-12-13T22:16:51+00:00",
+      "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "date": "2026-12-09T04:01:29+00:00",
+      "excerpt": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as ",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "date": "2026-12-07T21:46:56+00:00",
+      "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new m",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "date": "2026-11-29T23:58:09+00:00",
+      "excerpt": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point ",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "date": "2026-11-28T17:45:40+00:00",
+      "excerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "Three LLM inflection points in twelve months",
+      "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+      "date": "2026-11-24T23:02:07+00:00",
+      "excerpt": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going to pull out the major",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "Ladybird's first alpha release",
+      "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
+      "date": "2026-11-23T21:46:35+00:00",
+      "excerpt": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Skia for 2D graphics, f",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
+      "link": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
+      "date": "2026-11-17T16:48:33+00:00",
+      "excerpt": "Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide . I've released a complete rewrite of Datasette Lite using service workers, and it's now almost indistinguishable from the real server-side application. You can now do all of th",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "Locating the source of a mysterious beep with Claude",
+      "link": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
+      "date": "2026-11-09T23:57:21+00:00",
+      "excerpt": "Our house has a box room, full of boxes that we still haven't unpacked from our last move. A couple of weeks ago something in that room started intermittently beeping . The beeps were far enough apart that standing in the room and trying to determine the source of the noise was frustrating, and I re",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "Hide your slop PR descriptions behind <details><summary>",
+      "link": "https://simonwillison.net/2026/Nov/9/details-summary/",
+      "date": "2026-11-09T04:25:05+00:00",
+      "excerpt": "Most of the changes I make to my projects these days come in the form of PRs opened for me by Claude Code or Codex. The PR is my unit of work - I use them to bundle commits together, iterating on them until a feature is complete, document decisions and then merge the finished result. Today's coding ",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+      "link": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
+      "date": "2026-11-03T16:29:48+00:00",
+      "excerpt": "Yesterday's hot paper was Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights by Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab. The paper (OK, the authors classify is as a \"blog post\", but it's paper-shaped) found that frontier models, in particular G",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "The U.S. Census Bureau and “Super Intelligence”",
+      "link": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/",
+      "date": "2026-11-02T13:31:26+00:00",
+      "excerpt": "I was reminded today of AI Adoption Rate Trending Down for Large Companies , a chart produced by Apollo Global Management in September 2025, which appeared to show a slowdown in U.S. corporate AI adoption based on numbers collected by the U.S. Census Bureau. At the time I used that chart to demonstr",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "The October inflection point for vibe game development",
+      "link": "https://simonwillison.net/2026/Oct/28/vibe-game-development/",
+      "date": "2026-10-28T13:55:15+00:00",
+      "excerpt": "I've written before about how November 2025 was an inflection point for coding agents - the point where Opus 4.5 and GPT-5.1 crossed a tipping point that meant their respective coding agents became reliable daily drivers for software engineers. I think we've reached a new inflection point in October",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "Battle Drones - a vibe coded RTS with audio-based multiplayer",
+      "link": "https://simonwillison.net/2026/Oct/20/battledrones/",
+      "date": "2026-10-20T19:34:19+00:00",
+      "excerpt": "My latest vibe coded game experiment is a Command & Conquer style RTS (Real Time Strategy) game called Battle Drones ( play it here ). Unlike my previous experiments , this one is actually fun to play . I'm somewhat embarrassed to admit that I got there by telling Claude to \"Make it a LOT more fun\".",
+      "author": ""
+    },
+    {
+      "feed": "Simon Willison",
+      "title": "Hello Python 3.15, goodbye 3.10, and now I can use 3.11",
+      "link": "https://simonwillison.net/2026/Oct/12/python-3-15/",
+      "date": "2026-10-12T18:15:38+00:00",
+      "excerpt": "Python 3.15 is here ! Here's the essential What's new in Python 3.15 guide, this year curated by 3.14 and 3.15 release manager Hugo van Kemenade. As someone who builds open source software that works in every supported Python version, I get to say goodbye to Python 3.10 and start embracing features ",
+      "author": ""
+    },
+    {
+      "feed": "Yukta Subramanian",
+      "title": "Cancer is getting on my nerves (literally!)",
+      "link": "https://medium.com/@yukta.subramanian/cancer-is-getting-on-my-nerves-literally-e5a17d74a556?source=rss-65e1393d999d------2",
+      "date": "2026-02-24T19:06:27+00:00",
+      "excerpt": "A sneak peek into cancer neuroscience Cancer has been a mind-boggling problem for clinicians and researchers. The more we study it, the more we realise its complexity. Occasionally, however, we come across revelations and ideas that fundamentally shift the way we view this disease, for example, the ",
+      "author": "Yukta Subramanian"
+    },
+    {
+      "feed": "Yukta Subramanian",
+      "title": "The Tick-Tock Within Us",
+      "link": "https://medium.com/@yukta.subramanian/the-tick-tock-within-us-e31f3ef69ffc?source=rss-65e1393d999d------2",
+      "date": "2025-01-03T15:09:23+00:00",
+      "excerpt": "Where does the biological sense of time come from? Professor Carlos Ibáñez delivering the presentation speech for the 2017 Nobel Prize in Physiology or Medicine at the Stockholm Concert Hall. Copyright © Nobel Media AB 2017, Photo: Pi Frisk “Phileas Fogg, the main character in Jules Verne’s acclaime",
+      "author": "Yukta Subramanian"
+    },
+    {
+      "feed": "Daniel Stenberg",
+      "title": "curl 8.24.0",
+      "link": "https://daniel.haxx.se/blog/2026/12/09/curl-8-24-0/",
+      "date": "2026-12-09T07:01:21+00:00",
+      "excerpt": "Release presentation Numbers the 278th release 3 changes 56 days (total: 10,985) 448 bugfixes (total: 15,220) 642 commits (total: 40,729) 0 new public libcurl function (total: 100) 0 new curl_easy_setopt() option (total: 312) 0 new curl command line option (total: 278) 150 contributors, 109 new (tot",
+      "author": "Daniel Stenberg"
+    },
+    {
+      "feed": "Daniel Stenberg",
+      "title": "A fellow of the royal engineering academy",
+      "link": "https://daniel.haxx.se/blog/2026/12/08/a-fellow-of-the-royal-engineering-academy/",
+      "date": "2026-12-08T18:05:56+00:00",
+      "excerpt": "I was invited to, and I have accepted, to become a fellow of the Royal Swedish Academy of Engineering Sciences ( IVA ). I was formally nominated back in early October and have now been properly accepted. Publicly announced today. My IVA gold medal This is the same organization that honored me with a",
+      "author": "Daniel Stenberg"
+    },
+    {
+      "feed": "Daniel Stenberg",
+      "title": "curl on OSS-Scanner",
+      "link": "https://daniel.haxx.se/blog/2026/11/18/curl-on-oss-scanner/",
+      "date": "2026-11-18T09:19:33+00:00",
+      "excerpt": "OSS Scanner is a service by Anthropic to scan critical open-source repositories for security vulnerabilities Enrollment curl maintainer Max Dymond submitted pull-request 1191 to OSS-Scanner in the end of October and we were swiftly enrolled into the program. The idea for this service is inspired by ",
+      "author": "Daniel Stenberg"
+    },
+    {
+      "feed": "Daniel Stenberg",
+      "title": "The curl 30 years gource",
+      "link": "https://daniel.haxx.se/blog/2026/11/18/the-curl-30-years-gource/",
+      "date": "2026-11-17T23:19:19+00:00",
+      "excerpt": "In association with curl’s 30 year anniversary, I made another gource video visualizing its development. Unfortunately it doesn’t cover the full 30 years since we only have records from late 1999 until today; but it is still decent. Instead I added a little bonus: I’m doing a voice over comment trac",
+      "author": "Daniel Stenberg"
+    },
+    {
+      "feed": "Daniel Stenberg",
+      "title": "Actual curl rewrites in rust",
+      "link": "https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/",
+      "date": "2026-11-16T23:54:58+00:00",
+      "excerpt": "For a long time we have received repeated requests for, or questions about, a curl rewrite in rust. Often as a joke, but also seriously. A joke from years ago In this modern world of AIs, we have only been waiting for someone to prove it possible and now it seems we don’t have to wait anymore. This ",
+      "author": "Daniel Stenberg"
+    },
+    {
+      "feed": "Daniel Stenberg",
+      "title": "30 years of Internet transfers with curl",
+      "link": "https://daniel.haxx.se/blog/2026/11/11/30-years-of-internet-transfers-with-curl/",
+      "date": "2026-11-10T23:05:57+00:00",
+      "excerpt": "Thirty years ago, on November 11, 1996 the young Brazilian student Rafael Sagula posted the source code for his tiny HTTP download tool online. That was httpget 0.1: a little over 100 lines of C code. Bare bones source code with almost no error checks and limited functionality. httpget When I found ",
+      "author": "Daniel Stenberg"
+    },
+    {
+      "feed": "Daniel Stenberg",
+      "title": "Scrutinize our assessments",
+      "link": "https://daniel.haxx.se/blog/2026/11/03/scrutinize-our-assessments/",
+      "date": "2026-11-03T09:16:17+00:00",
+      "excerpt": "I recently blogged about how the curl project switched to doing all handling of vulnerabilities at severity LOW and MEDIUM in the public . Let me now describe how you can follow along this process and help out. Add your opinions, comments and assessments to help the curl project stay honest, do even",
+      "author": "Daniel Stenberg"
+    },
+    {
+      "feed": "Daniel Stenberg",
+      "title": "“ignore the slop”",
+      "link": "https://daniel.haxx.se/blog/2026/10/22/ignore-the-slop/",
+      "date": "2026-10-22T05:46:34+00:00",
+      "excerpt": "Lots of people who are against the use of AI for all its ethical and inherent issues tell me this. Just ignore it . Don’t let big AI control us. The “slop” they refer to is anything created that involved an AI, and in our case ( the curl project ) it is in particular vulnerability reports. “Ignoring",
+      "author": "Daniel Stenberg"
+    },
+    {
+      "feed": "Daniel Stenberg",
+      "title": "Do minor curl vulnerabilities in the open",
+      "link": "https://daniel.haxx.se/blog/2026/10/20/do-minor-curl-vulnerabilities-in-the-open/",
+      "date": "2026-10-20T06:09:42+00:00",
+      "excerpt": "The curl project has decided to alter its vulnerability disclosure program procedure and starting October 26 2026 , we insist that all vulnerability reports submitted to us that are deemed to be severity LOW or MEDIUM should instead be submitted as issues in our GitHub repository . Only vulnerabilit",
+      "author": "Daniel Stenberg"
+    },
+    {
+      "feed": "Daniel Stenberg",
+      "title": "OSI approved the curl license",
+      "link": "https://daniel.haxx.se/blog/2026/10/15/osi-approved-the-curl-license/",
+      "date": "2026-10-15T17:47:00+00:00",
+      "excerpt": "curl started out GPL licensed, as direct inheritance from its httpget days, but in October 1998 we switched to the Mozilla Public License (MPL). In 2001, we added the MIT license as an additional license to optionally use in addition to MPL. We made curl dual licensed because clearly the MPL license",
+      "author": "Daniel Stenberg"
     },
     {
       "feed": "Hillel Wayne",
@@ -2128,202 +2320,112 @@
       "date": "2022-11-15T02:00:00+00:00",
       "excerpt": "Fueled by the versatility of computer science, @avi_press learned by doing, then started a company to help clear the roadblocks he ran into. Get his full story on The ReadME Project:",
       "author": ""
-    },
-    {
-      "feed": "Yukta Subramanian",
-      "title": "Cancer is getting on my nerves (literally!)",
-      "link": "https://medium.com/@yukta.subramanian/cancer-is-getting-on-my-nerves-literally-e5a17d74a556?source=rss-65e1393d999d------2",
-      "date": "2026-02-24T19:06:27+00:00",
-      "excerpt": "A sneak peek into cancer neuroscience Cancer has been a mind-boggling problem for clinicians and researchers. The more we study it, the more we realise its complexity. Occasionally, however, we come across revelations and ideas that fundamentally shift the way we view this disease, for example, the ",
-      "author": "Yukta Subramanian"
-    },
-    {
-      "feed": "Yukta Subramanian",
-      "title": "The Tick-Tock Within Us",
-      "link": "https://medium.com/@yukta.subramanian/the-tick-tock-within-us-e31f3ef69ffc?source=rss-65e1393d999d------2",
-      "date": "2025-01-03T15:09:23+00:00",
-      "excerpt": "Where does the biological sense of time come from? Professor Carlos Ibáñez delivering the presentation speech for the 2017 Nobel Prize in Physiology or Medicine at the Stockholm Concert Hall. Copyright © Nobel Media AB 2017, Photo: Pi Frisk “Phileas Fogg, the main character in Jules Verne’s acclaime",
-      "author": "Yukta Subramanian"
-    },
-    {
-      "feed": "Matt Might",
-      "title": "HOWTO: Change your behavior",
-      "link": "http://matt.might.net/articles/how-to-change-your-behavior/",
-      "date": "2024-01-14T12:14:05-06:00",
-      "excerpt": "In theory, behavior change should be easy. At first glance, it seems like you control your behavior. So, if you desire different behavior, why doesn’t your behavior change as instantly as your desire to change it? In short, lasting change of habitual behaviors is a multi-stage process. In 1977, as p",
-      "author": ""
-    },
-    {
-      "feed": "Matt Might",
-      "title": "Hello, Perceptron: An introduction to artificial neural networks",
-      "link": "http://matt.might.net/articles/hello-perceptron/",
-      "date": "2023-05-05T09:05:31-05:00",
-      "excerpt": "Generative AI tools like ChatGPT and Midjournery are able to replicate (and often exceed) human-like performance on tasks like taking exams, generating text and making art. Even to seasoned programmers, their abilities can seem magical. But, obviously, there is no magic. These things are “just” arti",
-      "author": ""
-    },
-    {
-      "feed": "Matt Might",
-      "title": "Make a fun, infinitely replayable game in 5 minutes with GPT-4",
-      "link": "http://matt.might.net/articles/make-a-text-game-with-generative-ai/",
-      "date": "2023-04-01T10:48:44-05:00",
-      "excerpt": "Compared to prior versions, GPT-4 is more capable at writing fiction. Combined with its advances in reasoning, this allows it to maintain a consistent state in a fictional universe as it emulates a text-based adventure game like the classic Zork. In this article, I’ll explain how to convert GPT-4 in",
-      "author": ""
-    },
-    {
-      "feed": "Matt Might",
-      "title": "12 resolutions for programmers",
-      "link": "http://matt.might.net/articles/programmers-resolutions/",
-      "date": "2012-01-03T08:06:54-07:00",
-      "excerpt": "It’s important for programmers to continuously challenge themselves in order to avoid creative and technical stagnation. In the spirit of the new year, back in 2012, I compiled twelve month-sized resolutions to help avoid that stagnation. I’ve updated that list for 2023. Each month is an annually re",
-      "author": ""
-    },
-    {
-      "feed": "Matt Might",
-      "title": "26 programming languages in 25 days, Part 2: Reflections on language design",
-      "link": "http://matt.might.net/articles/26-languages-part2/",
-      "date": "2022-12-31T12:36:56-07:00",
-      "excerpt": "I recently wrote about completing Advent of Code 2022 using a different programming language (or two) every day for 25 days. That note focused on the strategy, tactics and logistics involved in using 26 languages in 25 days without saying much about the languages or the experience itself. Using so m",
-      "author": ""
-    },
-    {
-      "feed": "Matt Might",
-      "title": "26 programming languages in 25 days, Part 1: Strategy, tactics and logistics",
-      "link": "http://matt.might.net/articles/26-languages-part1/",
-      "date": "2022-12-27T16:28:42-07:00",
-      "excerpt": "Since making a sudden leap from computer science to academic medicine about seven years ago, I haven’t programmed as much. I love what I do in medicine and biology, and I love helping patients. But, I have missed programming – and programming languages. Then I came across the Advent of Code on Masto",
-      "author": ""
-    },
-    {
-      "feed": "Matt Might",
-      "title": "HOWTO: Avoid temptation -- why avoiding temptation is harder than you think",
-      "link": "http://matt.might.net/articles/how-to-avoid-temptation/",
-      "date": "2022-11-28T06:16:39-06:00",
-      "excerpt": "The ability to avoid temptation is a modern superpower. With temptation ubiquitous, avoiding it is essential in fighting procrastination; keeping finances healthy; managing diet and weight; boosting productivity; and maintaining healthy relationships. Avoiding temptation hard because before you are ",
-      "author": ""
-    },
-    {
-      "feed": "Matt Might",
-      "title": "HOWTO: Control yourself",
-      "link": "http://matt.might.net/articles/how-to-control-yourself/",
-      "date": "2022-11-01T13:05:08-05:00",
-      "excerpt": "Why is self-control so hard? Even though you have control over what you choose to do, you may find yourself in the puzzling position of regretting the decisions of your prior self. For instance, if you need to lose weight but you bust your calorie budget with that extra piece of cake, you appear to ",
-      "author": ""
-    },
-    {
-      "feed": "Matt Might",
-      "title": "HOWTO: Get tenure",
-      "link": "http://matt.might.net/articles/tenure/",
-      "date": "2015-08-18T10:33:03-06:00",
-      "excerpt": "Even before I got tenure, folks have told me they’re “looking forward to an academic advice post on tenure.” From how to get a Ph.D. to monthly resolutions for grad students , I’ve found it easy to write academic posts on just about every topic. Except this one. I got tenure over a year ago, yet eve",
-      "author": ""
-    },
-    {
-      "feed": "Matt Might",
-      "title": "Counting hash collisions with the birthday paradox",
-      "link": "http://matt.might.net/articles/counting-hash-collisions/",
-      "date": "2015-07-16T23:33:41-04:00",
-      "excerpt": "The birthday paradox observes that in a room of 23 people, the odds that at least two people share a birthday is 50% The same logic that drives matching birthdays also drives the probability that one can find collisions with a hash function. In other words, if you have a uniform hashing function tha",
-      "author": ""
-    },
-    {
-      "feed": "Mike Hicks",
-      "title": "Beyond Penetrate-and-Patch",
-      "link": "https://mhicks.me/blog/beyond-penetrate-and-patch/",
-      "date": "2026-05-05T00:00:00+00:00",
-      "excerpt": "In April, Anthropic announced Claude Mythos Preview alongside Project Glasswing, reporting that the model had identified thousands of high-severity zero-day vulnerabilities across every major operating system and web browser, including a 27-year-old bug in OpenBSD. 1 Days later, Mozilla announced pa",
-      "author": ""
-    },
-    {
-      "feed": "Mike Hicks",
-      "title": "Hello, World: A New Blog",
-      "link": "https://mhicks.me/blog/hello-world/",
-      "date": "2026-03-12T00:00:00+00:00",
-      "excerpt": "Welcome to my blog. After years of inactivity on the blogging front, I feel I have the time and energy to start writing again. The PL Enthusiast will remain where it is, and new thoughts will show up here. What to expect I plan to write about topics I think about in my research and teaching.",
-      "author": ""
-    },
-    {
-      "feed": "Daniel Stenberg",
-      "title": "curl 8.24.0",
-      "link": "https://daniel.haxx.se/blog/2026/12/09/curl-8-24-0/",
-      "date": "2026-12-09T07:01:21+00:00",
-      "excerpt": "Release presentation Numbers the 278th release 3 changes 56 days (total: 10,985) 448 bugfixes (total: 15,220) 642 commits (total: 40,729) 0 new public libcurl function (total: 100) 0 new curl_easy_setopt() option (total: 312) 0 new curl command line option (total: 278) 150 contributors, 109 new (tot",
-      "author": "Daniel Stenberg"
-    },
-    {
-      "feed": "Daniel Stenberg",
-      "title": "A fellow of the royal engineering academy",
-      "link": "https://daniel.haxx.se/blog/2026/12/08/a-fellow-of-the-royal-engineering-academy/",
-      "date": "2026-12-08T18:05:56+00:00",
-      "excerpt": "I was invited to, and I have accepted, to become a fellow of the Royal Swedish Academy of Engineering Sciences ( IVA ). I was formally nominated back in early October and have now been properly accepted. Publicly announced today. My IVA gold medal This is the same organization that honored me with a",
-      "author": "Daniel Stenberg"
-    },
-    {
-      "feed": "Daniel Stenberg",
-      "title": "curl on OSS-Scanner",
-      "link": "https://daniel.haxx.se/blog/2026/11/18/curl-on-oss-scanner/",
-      "date": "2026-11-18T09:19:33+00:00",
-      "excerpt": "OSS Scanner is a service by Anthropic to scan critical open-source repositories for security vulnerabilities Enrollment curl maintainer Max Dymond submitted pull-request 1191 to OSS-Scanner in the end of October and we were swiftly enrolled into the program. The idea for this service is inspired by ",
-      "author": "Daniel Stenberg"
-    },
-    {
-      "feed": "Daniel Stenberg",
-      "title": "The curl 30 years gource",
-      "link": "https://daniel.haxx.se/blog/2026/11/18/the-curl-30-years-gource/",
-      "date": "2026-11-17T23:19:19+00:00",
-      "excerpt": "In association with curl’s 30 year anniversary, I made another gource video visualizing its development. Unfortunately it doesn’t cover the full 30 years since we only have records from late 1999 until today; but it is still decent. Instead I added a little bonus: I’m doing a voice over comment trac",
-      "author": "Daniel Stenberg"
-    },
-    {
-      "feed": "Daniel Stenberg",
-      "title": "Actual curl rewrites in rust",
-      "link": "https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/",
-      "date": "2026-11-16T23:54:58+00:00",
-      "excerpt": "For a long time we have received repeated requests for, or questions about, a curl rewrite in rust. Often as a joke, but also seriously. A joke from years ago In this modern world of AIs, we have only been waiting for someone to prove it possible and now it seems we don’t have to wait anymore. This ",
-      "author": "Daniel Stenberg"
-    },
-    {
-      "feed": "Daniel Stenberg",
-      "title": "30 years of Internet transfers with curl",
-      "link": "https://daniel.haxx.se/blog/2026/11/11/30-years-of-internet-transfers-with-curl/",
-      "date": "2026-11-10T23:05:57+00:00",
-      "excerpt": "Thirty years ago, on November 11, 1996 the young Brazilian student Rafael Sagula posted the source code for his tiny HTTP download tool online. That was httpget 0.1: a little over 100 lines of C code. Bare bones source code with almost no error checks and limited functionality. httpget When I found ",
-      "author": "Daniel Stenberg"
-    },
-    {
-      "feed": "Daniel Stenberg",
-      "title": "Scrutinize our assessments",
-      "link": "https://daniel.haxx.se/blog/2026/11/03/scrutinize-our-assessments/",
-      "date": "2026-11-03T09:16:17+00:00",
-      "excerpt": "I recently blogged about how the curl project switched to doing all handling of vulnerabilities at severity LOW and MEDIUM in the public . Let me now describe how you can follow along this process and help out. Add your opinions, comments and assessments to help the curl project stay honest, do even",
-      "author": "Daniel Stenberg"
-    },
-    {
-      "feed": "Daniel Stenberg",
-      "title": "“ignore the slop”",
-      "link": "https://daniel.haxx.se/blog/2026/10/22/ignore-the-slop/",
-      "date": "2026-10-22T05:46:34+00:00",
-      "excerpt": "Lots of people who are against the use of AI for all its ethical and inherent issues tell me this. Just ignore it . Don’t let big AI control us. The “slop” they refer to is anything created that involved an AI, and in our case ( the curl project ) it is in particular vulnerability reports. “Ignoring",
-      "author": "Daniel Stenberg"
-    },
-    {
-      "feed": "Daniel Stenberg",
-      "title": "Do minor curl vulnerabilities in the open",
-      "link": "https://daniel.haxx.se/blog/2026/10/20/do-minor-curl-vulnerabilities-in-the-open/",
-      "date": "2026-10-20T06:09:42+00:00",
-      "excerpt": "The curl project has decided to alter its vulnerability disclosure program procedure and starting October 26 2026 , we insist that all vulnerability reports submitted to us that are deemed to be severity LOW or MEDIUM should instead be submitted as issues in our GitHub repository . Only vulnerabilit",
-      "author": "Daniel Stenberg"
-    },
-    {
-      "feed": "Daniel Stenberg",
-      "title": "OSI approved the curl license",
-      "link": "https://daniel.haxx.se/blog/2026/10/15/osi-approved-the-curl-license/",
-      "date": "2026-10-15T17:47:00+00:00",
-      "excerpt": "curl started out GPL licensed, as direct inheritance from its httpget days, but in October 1998 we switched to the Mozilla Public License (MPL). In 2001, we added the MIT license as an additional license to optionally use in addition to MPL. We made curl dual licensed because clearly the MPL license",
-      "author": "Daniel Stenberg"
     }
   ],
   "errors": {},
   "feedCache": {
+    "Leonardo de Moura": {
+      "etag": "\"6b1cc86c-26bc\"",
+      "last_modified": "Sat, 12 Dec 2026 04:07:08 GMT",
+      "articles": [
+        {
+          "feed": "Leonardo de Moura",
+          "title": "Lean Now Ships with Verified Kernels",
+          "link": "https://leodemoura.github.io/blog/2026-10-15-lean-now-ships-with-verified-kernels/",
+          "date": "2026-10-15T00:00:00+00:00",
+          "excerpt": "AI agents are very effective at finding vulnerabilities in our software. This includes the kernel (the proof checker) of the Lean proof assistant. See our two recent postmortems (August 1, August 24). We are strengthening the official kernel, adding new kernels, and building new tools that simplify ",
+          "author": ""
+        },
+        {
+          "feed": "Leonardo de Moura",
+          "title": "Postmortem for the Kernel Soundness Bug Hunt",
+          "link": "https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt/",
+          "date": "2026-08-24T00:00:00+00:00",
+          "excerpt": "This is a follow-up to Postmortem for Kernel Soundness Bug #14576. We describe the kernel soundness bug hunt using OpenAI internal models, the new bugs found, and the actions the Lean FRO is taking to increase trust.",
+          "author": ""
+        },
+        {
+          "feed": "Leonardo de Moura",
+          "title": "Postmortem for Kernel Soundness Bug #14576",
+          "link": "https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/",
+          "date": "2026-08-01T00:00:00+00:00",
+          "excerpt": "A soundness bug in the Lean kernel (#14576) was reported and fixed during the week of July 27. It has had visibility on Zulip and social media (e.g., X, LinkedIn, and Mastodon).",
+          "author": ""
+        },
+        {
+          "feed": "Leonardo de Moura",
+          "title": "Signal Shot: The Platform Is Ready",
+          "link": "https://leodemoura.github.io/blog/2026-4-20-signal-shot-the-platform-is-ready/",
+          "date": "2026-04-20T00:00:00+00:00",
+          "excerpt": "Signal Shot is a public moonshot to verify the Signal protocol and its Rust implementation using Lean. Not the math on paper. The actual code. It is a joint effort of Signal (Rolfe Schmidt), the Beneficial AI Foundation (Max Tegmark), and the Lean FRO. BAIF's launch post is here.",
+          "author": ""
+        },
+        {
+          "feed": "Leonardo de Moura",
+          "title": "Why Lean?",
+          "link": "https://leodemoura.github.io/blog/2026-4-2-why-lean/",
+          "date": "2026-04-02T00:00:00+00:00",
+          "excerpt": "Markus de Medeiros wanted to understand garbled circuits. He had no formal training in cryptography. He spent an afternoon in Lean: a circuit evaluator in functional style, a custom DSL via metaprogramming, OpenSSL bindings via FFI, a correctness proof for his serializer, and a mutable garbling algo",
+          "author": ""
+        },
+        {
+          "feed": "Leonardo de Moura",
+          "title": "Cray Colloquium at the University of Minnesota",
+          "link": "https://leodemoura.github.io/notes/2026-3-28-cray-colloquium-at-the-university-of-minnesota/",
+          "date": "2026-03-28T00:00:00+00:00",
+          "excerpt": "Next Monday, I am giving the Cray Distinguished Colloquium at the University of Minnesota Department of Computer Science & Engineering. The Cray Colloquium Series was founded more than 30 years ago with a donation from Cray Inc. to honor the contributions and legacies of Dr. Seymour Cray. Past speak",
+          "author": ""
+        },
+        {
+          "feed": "Leonardo de Moura",
+          "title": "Who Watches the Provers?",
+          "link": "https://leodemoura.github.io/blog/2026-3-16-who-watches-the-provers/",
+          "date": "2026-03-16T00:00:00+00:00",
+          "excerpt": "In 2026, a skilled researcher using Claude (Opus 4.6), with real-time support from the Rocq development team, found seven kernel bugs in Rocq, a widely used proof assistant. Seven independent paths to proving something false. Rocq is a serious system with decades of foundational work. But even Rocq ",
+          "author": ""
+        },
+        {
+          "feed": "Leonardo de Moura",
+          "title": "This website is now powered by Verso",
+          "link": "https://leodemoura.github.io/notes/2026-3-15-this-website-is-now-powered-by-verso/",
+          "date": "2026-03-15T00:00:00+00:00",
+          "excerpt": "This website is now built with Verso, the documentation tool for Lean. Verso is developed by David Thrane Christiansen at the Lean FRO. It powers the Lean language reference manual, the Lean website, and now this site. The main motivation: Lean code examples in blog posts are type-checked at build t",
+          "author": ""
+        },
+        {
+          "feed": "Leonardo de Moura",
+          "title": "Teaching AI to Make Proof Automation Work",
+          "link": "https://leodemoura.github.io/blog/2026-3-14-teaching-ai-to-make-proof-automation-work/",
+          "date": "2026-03-14T00:00:00+00:00",
+          "excerpt": "Consider this goal: example {α} [CommRing α] [IsCharP α 0] [NoNatZeroDivisors α] (d t d_inv : α) (Δ40 : d * (d + t + d * t) = 0) (Δ41 : d^2 * (d + d * t - 2 * d * t^2 + d * t^4 + d^2 * t^4) = 0) (_ : d * d_inv = 1) : t + 2 * t^2 - t^3 - 2 * t^4 + t^5 = 0 := by grind",
+          "author": ""
+        },
+        {
+          "feed": "Leonardo de Moura",
+          "title": "sym => : interactive mode for scalable verification",
+          "link": "https://leodemoura.github.io/notes/2026-3-13-sym---interactive-mode-for-scalable-verification/",
+          "date": "2026-03-13T00:00:00+00:00",
+          "excerpt": "We are building sym =>, a new interactive tactic mode for writing scalable verification proofs in Lean. It extends grind's interactive mode with tactics from the Sym framework — our infrastructure for symbolic manipulation that achieves linear scaling on verification tasks where traditional approach",
+          "author": ""
+        },
+        {
+          "feed": "Leonardo de Moura",
+          "title": "When AI Writes the World's Software, Who Verifies It?",
+          "link": "https://leodemoura.github.io/blog/2026-2-28-when-ai-writes-the-worlds-software-who-verifies-it/",
+          "date": "2026-02-28T00:00:00+00:00",
+          "excerpt": "Code Metal recently raised $125 million to rewrite defense industry code using AI. Google and Microsoft both report that 25–30% of their new code is AI-generated. AWS used AI to modernize 40 million lines of COBOL for Toyota. Microsoft's CTO predicts that 95% of all code will be AI-generated by 2030",
+          "author": ""
+        },
+        {
+          "feed": "Leonardo de Moura",
+          "title": "Proof Assistants in the Age of AI",
+          "link": "https://leodemoura.github.io/blog/2026-2-18-proof-assistants-in-the-age-of-ai/",
+          "date": "2026-02-18T00:00:00+00:00",
+          "excerpt": "AI is transforming how we write formal proofs. Language models can now generate thousands of lines of verified mathematics with minimal human guidance, and the cost keeps dropping. This is exciting, and it raises a natural question: what role does the choice of proof assistant play when AI is doing ",
+          "author": ""
+        }
+      ]
+    },
     "Dan Luu": {
       "etag": "W/\"6b111a59-659f7d\"",
       "last_modified": "Thu, 03 Dec 2026 07:29:29 GMT",
@@ -3354,132 +3456,6 @@
         }
       ]
     },
-    "Simon Willison": {
-      "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 22:16:51 GMT",
-      "articles": [
-        {
-          "feed": "Simon Willison",
-          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-          "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-          "date": "2026-12-13T22:16:51+00:00",
-          "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2",
-          "author": ""
-        },
-        {
-          "feed": "Simon Willison",
-          "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-          "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-          "date": "2026-12-09T04:01:29+00:00",
-          "excerpt": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as ",
-          "author": ""
-        },
-        {
-          "feed": "Simon Willison",
-          "title": "A web app for running live transcription through Cohere Transcribe 2",
-          "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-          "date": "2026-12-07T21:46:56+00:00",
-          "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new m",
-          "author": ""
-        },
-        {
-          "feed": "Simon Willison",
-          "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-          "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-          "date": "2026-11-29T23:58:09+00:00",
-          "excerpt": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point ",
-          "author": ""
-        },
-        {
-          "feed": "Simon Willison",
-          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-          "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-          "date": "2026-11-28T17:45:40+00:00",
-          "excerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely",
-          "author": ""
-        },
-        {
-          "feed": "Simon Willison",
-          "title": "Three LLM inflection points in twelve months",
-          "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-          "date": "2026-11-24T23:02:07+00:00",
-          "excerpt": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going to pull out the major",
-          "author": ""
-        },
-        {
-          "feed": "Simon Willison",
-          "title": "Ladybird's first alpha release",
-          "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
-          "date": "2026-11-23T21:46:35+00:00",
-          "excerpt": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Skia for 2D graphics, f",
-          "author": ""
-        },
-        {
-          "feed": "Simon Willison",
-          "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-          "link": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-          "date": "2026-11-17T16:48:33+00:00",
-          "excerpt": "Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide . I've released a complete rewrite of Datasette Lite using service workers, and it's now almost indistinguishable from the real server-side application. You can now do all of th",
-          "author": ""
-        },
-        {
-          "feed": "Simon Willison",
-          "title": "Locating the source of a mysterious beep with Claude",
-          "link": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
-          "date": "2026-11-09T23:57:21+00:00",
-          "excerpt": "Our house has a box room, full of boxes that we still haven't unpacked from our last move. A couple of weeks ago something in that room started intermittently beeping . The beeps were far enough apart that standing in the room and trying to determine the source of the noise was frustrating, and I re",
-          "author": ""
-        },
-        {
-          "feed": "Simon Willison",
-          "title": "Hide your slop PR descriptions behind <details><summary>",
-          "link": "https://simonwillison.net/2026/Nov/9/details-summary/",
-          "date": "2026-11-09T04:25:05+00:00",
-          "excerpt": "Most of the changes I make to my projects these days come in the form of PRs opened for me by Claude Code or Codex. The PR is my unit of work - I use them to bundle commits together, iterating on them until a feature is complete, document decisions and then merge the finished result. Today's coding ",
-          "author": ""
-        },
-        {
-          "feed": "Simon Willison",
-          "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-          "link": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
-          "date": "2026-11-03T16:29:48+00:00",
-          "excerpt": "Yesterday's hot paper was Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights by Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab. The paper (OK, the authors classify is as a \"blog post\", but it's paper-shaped) found that frontier models, in particular G",
-          "author": ""
-        },
-        {
-          "feed": "Simon Willison",
-          "title": "The U.S. Census Bureau and “Super Intelligence”",
-          "link": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/",
-          "date": "2026-11-02T13:31:26+00:00",
-          "excerpt": "I was reminded today of AI Adoption Rate Trending Down for Large Companies , a chart produced by Apollo Global Management in September 2025, which appeared to show a slowdown in U.S. corporate AI adoption based on numbers collected by the U.S. Census Bureau. At the time I used that chart to demonstr",
-          "author": ""
-        },
-        {
-          "feed": "Simon Willison",
-          "title": "The October inflection point for vibe game development",
-          "link": "https://simonwillison.net/2026/Oct/28/vibe-game-development/",
-          "date": "2026-10-28T13:55:15+00:00",
-          "excerpt": "I've written before about how November 2025 was an inflection point for coding agents - the point where Opus 4.5 and GPT-5.1 crossed a tipping point that meant their respective coding agents became reliable daily drivers for software engineers. I think we've reached a new inflection point in October",
-          "author": ""
-        },
-        {
-          "feed": "Simon Willison",
-          "title": "Battle Drones - a vibe coded RTS with audio-based multiplayer",
-          "link": "https://simonwillison.net/2026/Oct/20/battledrones/",
-          "date": "2026-10-20T19:34:19+00:00",
-          "excerpt": "My latest vibe coded game experiment is a Command & Conquer style RTS (Real Time Strategy) game called Battle Drones ( play it here ). Unlike my previous experiments , this one is actually fun to play . I'm somewhat embarrassed to admit that I got there by telling Claude to \"Make it a LOT more fun\".",
-          "author": ""
-        },
-        {
-          "feed": "Simon Willison",
-          "title": "Hello Python 3.15, goodbye 3.10, and now I can use 3.11",
-          "link": "https://simonwillison.net/2026/Oct/12/python-3-15/",
-          "date": "2026-10-12T18:15:38+00:00",
-          "excerpt": "Python 3.15 is here ! Here's the essential What's new in Python 3.15 guide, this year curated by 3.14 and 3.15 release manager Hugo van Kemenade. As someone who builds open source software that works in every supported Python version, I get to say goodbye to Python 3.10 and start embracing features ",
-          "author": ""
-        }
-      ]
-    },
     "Automating Mathematics": {
       "etag": "\"6ae09957-4754\"",
       "last_modified": "Tue, 27 Oct 2026 12:30:15 GMT",
@@ -3740,110 +3716,8 @@
         }
       ]
     },
-    "Leonardo de Moura": {
-      "etag": "\"6b1cc86d-26bc\"",
-      "last_modified": "Sat, 12 Dec 2026 04:07:09 GMT",
-      "articles": [
-        {
-          "feed": "Leonardo de Moura",
-          "title": "Lean Now Ships with Verified Kernels",
-          "link": "https://leodemoura.github.io/blog/2026-10-15-lean-now-ships-with-verified-kernels/",
-          "date": "2026-10-15T00:00:00+00:00",
-          "excerpt": "AI agents are very effective at finding vulnerabilities in our software. This includes the kernel (the proof checker) of the Lean proof assistant. See our two recent postmortems (August 1, August 24). We are strengthening the official kernel, adding new kernels, and building new tools that simplify ",
-          "author": ""
-        },
-        {
-          "feed": "Leonardo de Moura",
-          "title": "Postmortem for the Kernel Soundness Bug Hunt",
-          "link": "https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt/",
-          "date": "2026-08-24T00:00:00+00:00",
-          "excerpt": "This is a follow-up to Postmortem for Kernel Soundness Bug #14576. We describe the kernel soundness bug hunt using OpenAI internal models, the new bugs found, and the actions the Lean FRO is taking to increase trust.",
-          "author": ""
-        },
-        {
-          "feed": "Leonardo de Moura",
-          "title": "Postmortem for Kernel Soundness Bug #14576",
-          "link": "https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/",
-          "date": "2026-08-01T00:00:00+00:00",
-          "excerpt": "A soundness bug in the Lean kernel (#14576) was reported and fixed during the week of July 27. It has had visibility on Zulip and social media (e.g., X, LinkedIn, and Mastodon).",
-          "author": ""
-        },
-        {
-          "feed": "Leonardo de Moura",
-          "title": "Signal Shot: The Platform Is Ready",
-          "link": "https://leodemoura.github.io/blog/2026-4-20-signal-shot-the-platform-is-ready/",
-          "date": "2026-04-20T00:00:00+00:00",
-          "excerpt": "Signal Shot is a public moonshot to verify the Signal protocol and its Rust implementation using Lean. Not the math on paper. The actual code. It is a joint effort of Signal (Rolfe Schmidt), the Beneficial AI Foundation (Max Tegmark), and the Lean FRO. BAIF's launch post is here.",
-          "author": ""
-        },
-        {
-          "feed": "Leonardo de Moura",
-          "title": "Why Lean?",
-          "link": "https://leodemoura.github.io/blog/2026-4-2-why-lean/",
-          "date": "2026-04-02T00:00:00+00:00",
-          "excerpt": "Markus de Medeiros wanted to understand garbled circuits. He had no formal training in cryptography. He spent an afternoon in Lean: a circuit evaluator in functional style, a custom DSL via metaprogramming, OpenSSL bindings via FFI, a correctness proof for his serializer, and a mutable garbling algo",
-          "author": ""
-        },
-        {
-          "feed": "Leonardo de Moura",
-          "title": "Cray Colloquium at the University of Minnesota",
-          "link": "https://leodemoura.github.io/notes/2026-3-28-cray-colloquium-at-the-university-of-minnesota/",
-          "date": "2026-03-28T00:00:00+00:00",
-          "excerpt": "Next Monday, I am giving the Cray Distinguished Colloquium at the University of Minnesota Department of Computer Science & Engineering. The Cray Colloquium Series was founded more than 30 years ago with a donation from Cray Inc. to honor the contributions and legacies of Dr. Seymour Cray. Past speak",
-          "author": ""
-        },
-        {
-          "feed": "Leonardo de Moura",
-          "title": "Who Watches the Provers?",
-          "link": "https://leodemoura.github.io/blog/2026-3-16-who-watches-the-provers/",
-          "date": "2026-03-16T00:00:00+00:00",
-          "excerpt": "In 2026, a skilled researcher using Claude (Opus 4.6), with real-time support from the Rocq development team, found seven kernel bugs in Rocq, a widely used proof assistant. Seven independent paths to proving something false. Rocq is a serious system with decades of foundational work. But even Rocq ",
-          "author": ""
-        },
-        {
-          "feed": "Leonardo de Moura",
-          "title": "This website is now powered by Verso",
-          "link": "https://leodemoura.github.io/notes/2026-3-15-this-website-is-now-powered-by-verso/",
-          "date": "2026-03-15T00:00:00+00:00",
-          "excerpt": "This website is now built with Verso, the documentation tool for Lean. Verso is developed by David Thrane Christiansen at the Lean FRO. It powers the Lean language reference manual, the Lean website, and now this site. The main motivation: Lean code examples in blog posts are type-checked at build t",
-          "author": ""
-        },
-        {
-          "feed": "Leonardo de Moura",
-          "title": "Teaching AI to Make Proof Automation Work",
-          "link": "https://leodemoura.github.io/blog/2026-3-14-teaching-ai-to-make-proof-automation-work/",
-          "date": "2026-03-14T00:00:00+00:00",
-          "excerpt": "Consider this goal: example {α} [CommRing α] [IsCharP α 0] [NoNatZeroDivisors α] (d t d_inv : α) (Δ40 : d * (d + t + d * t) = 0) (Δ41 : d^2 * (d + d * t - 2 * d * t^2 + d * t^4 + d^2 * t^4) = 0) (_ : d * d_inv = 1) : t + 2 * t^2 - t^3 - 2 * t^4 + t^5 = 0 := by grind",
-          "author": ""
-        },
-        {
-          "feed": "Leonardo de Moura",
-          "title": "sym => : interactive mode for scalable verification",
-          "link": "https://leodemoura.github.io/notes/2026-3-13-sym---interactive-mode-for-scalable-verification/",
-          "date": "2026-03-13T00:00:00+00:00",
-          "excerpt": "We are building sym =>, a new interactive tactic mode for writing scalable verification proofs in Lean. It extends grind's interactive mode with tactics from the Sym framework — our infrastructure for symbolic manipulation that achieves linear scaling on verification tasks where traditional approach",
-          "author": ""
-        },
-        {
-          "feed": "Leonardo de Moura",
-          "title": "When AI Writes the World's Software, Who Verifies It?",
-          "link": "https://leodemoura.github.io/blog/2026-2-28-when-ai-writes-the-worlds-software-who-verifies-it/",
-          "date": "2026-02-28T00:00:00+00:00",
-          "excerpt": "Code Metal recently raised $125 million to rewrite defense industry code using AI. Google and Microsoft both report that 25–30% of their new code is AI-generated. AWS used AI to modernize 40 million lines of COBOL for Toyota. Microsoft's CTO predicts that 95% of all code will be AI-generated by 2030",
-          "author": ""
-        },
-        {
-          "feed": "Leonardo de Moura",
-          "title": "Proof Assistants in the Age of AI",
-          "link": "https://leodemoura.github.io/blog/2026-2-18-proof-assistants-in-the-age-of-ai/",
-          "date": "2026-02-18T00:00:00+00:00",
-          "excerpt": "AI is transforming how we write formal proofs. Language models can now generate thousands of lines of verified mathematics with minimal human guidance, and the cost keeps dropping. This is exciting, and it raises a natural question: what role does the choice of proof assistant play when AI is doing ",
-          "author": ""
-        }
-      ]
-    },
     "Experimental History": {
-      "etag": "W/\"101536-z24dJo7MOSOyoPjLZaUmVb3c/ts\"",
+      "etag": "W/\"101536-JOlgdqiy0xOYvasNmtQeag7A7y0\"",
       "last_modified": null,
       "articles": [
         {
@@ -4005,6 +3879,348 @@
           "date": "2026-03-17T13:33:13+00:00",
           "excerpt": "photo cred: my dad If they labeled it explicitly, one of the biggest categories on Substack would be called something like, “People Pretending to Be Persecuted”. Browse any genre and you’ll find writers touting their exile from polite society with titles like “DR. BOB’S POLITICALLY INCORRECT HOEDOWN",
           "author": "Adam Mastroianni"
+        }
+      ]
+    },
+    "Mike Hicks": {
+      "etag": "\"6b200b62-b0f\"",
+      "last_modified": "Mon, 14 Dec 2026 15:29:38 GMT",
+      "articles": [
+        {
+          "feed": "Mike Hicks",
+          "title": "Beyond Penetrate-and-Patch",
+          "link": "https://mhicks.me/blog/beyond-penetrate-and-patch/",
+          "date": "2026-05-05T00:00:00+00:00",
+          "excerpt": "In April, Anthropic announced Claude Mythos Preview alongside Project Glasswing, reporting that the model had identified thousands of high-severity zero-day vulnerabilities across every major operating system and web browser, including a 27-year-old bug in OpenBSD. 1 Days later, Mozilla announced pa",
+          "author": ""
+        },
+        {
+          "feed": "Mike Hicks",
+          "title": "Hello, World: A New Blog",
+          "link": "https://mhicks.me/blog/hello-world/",
+          "date": "2026-03-12T00:00:00+00:00",
+          "excerpt": "Welcome to my blog. After years of inactivity on the blogging front, I feel I have the time and energy to start writing again. The PL Enthusiast will remain where it is, and new thoughts will show up here. What to expect I plan to write about topics I think about in my research and teaching.",
+          "author": ""
+        }
+      ]
+    },
+    "Matt Might": {
+      "etag": "\"6a6d2970-5504\"",
+      "last_modified": "Fri, 31 Jul 2026 23:02:08 GMT",
+      "articles": [
+        {
+          "feed": "Matt Might",
+          "title": "HOWTO: Change your behavior",
+          "link": "http://matt.might.net/articles/how-to-change-your-behavior/",
+          "date": "2024-01-14T12:14:05-06:00",
+          "excerpt": "In theory, behavior change should be easy. At first glance, it seems like you control your behavior. So, if you desire different behavior, why doesn’t your behavior change as instantly as your desire to change it? In short, lasting change of habitual behaviors is a multi-stage process. In 1977, as p",
+          "author": ""
+        },
+        {
+          "feed": "Matt Might",
+          "title": "Hello, Perceptron: An introduction to artificial neural networks",
+          "link": "http://matt.might.net/articles/hello-perceptron/",
+          "date": "2023-05-05T09:05:31-05:00",
+          "excerpt": "Generative AI tools like ChatGPT and Midjournery are able to replicate (and often exceed) human-like performance on tasks like taking exams, generating text and making art. Even to seasoned programmers, their abilities can seem magical. But, obviously, there is no magic. These things are “just” arti",
+          "author": ""
+        },
+        {
+          "feed": "Matt Might",
+          "title": "Make a fun, infinitely replayable game in 5 minutes with GPT-4",
+          "link": "http://matt.might.net/articles/make-a-text-game-with-generative-ai/",
+          "date": "2023-04-01T10:48:44-05:00",
+          "excerpt": "Compared to prior versions, GPT-4 is more capable at writing fiction. Combined with its advances in reasoning, this allows it to maintain a consistent state in a fictional universe as it emulates a text-based adventure game like the classic Zork. In this article, I’ll explain how to convert GPT-4 in",
+          "author": ""
+        },
+        {
+          "feed": "Matt Might",
+          "title": "12 resolutions for programmers",
+          "link": "http://matt.might.net/articles/programmers-resolutions/",
+          "date": "2012-01-03T08:06:54-07:00",
+          "excerpt": "It’s important for programmers to continuously challenge themselves in order to avoid creative and technical stagnation. In the spirit of the new year, back in 2012, I compiled twelve month-sized resolutions to help avoid that stagnation. I’ve updated that list for 2023. Each month is an annually re",
+          "author": ""
+        },
+        {
+          "feed": "Matt Might",
+          "title": "26 programming languages in 25 days, Part 2: Reflections on language design",
+          "link": "http://matt.might.net/articles/26-languages-part2/",
+          "date": "2022-12-31T12:36:56-07:00",
+          "excerpt": "I recently wrote about completing Advent of Code 2022 using a different programming language (or two) every day for 25 days. That note focused on the strategy, tactics and logistics involved in using 26 languages in 25 days without saying much about the languages or the experience itself. Using so m",
+          "author": ""
+        },
+        {
+          "feed": "Matt Might",
+          "title": "26 programming languages in 25 days, Part 1: Strategy, tactics and logistics",
+          "link": "http://matt.might.net/articles/26-languages-part1/",
+          "date": "2022-12-27T16:28:42-07:00",
+          "excerpt": "Since making a sudden leap from computer science to academic medicine about seven years ago, I haven’t programmed as much. I love what I do in medicine and biology, and I love helping patients. But, I have missed programming – and programming languages. Then I came across the Advent of Code on Masto",
+          "author": ""
+        },
+        {
+          "feed": "Matt Might",
+          "title": "HOWTO: Avoid temptation -- why avoiding temptation is harder than you think",
+          "link": "http://matt.might.net/articles/how-to-avoid-temptation/",
+          "date": "2022-11-28T06:16:39-06:00",
+          "excerpt": "The ability to avoid temptation is a modern superpower. With temptation ubiquitous, avoiding it is essential in fighting procrastination; keeping finances healthy; managing diet and weight; boosting productivity; and maintaining healthy relationships. Avoiding temptation hard because before you are ",
+          "author": ""
+        },
+        {
+          "feed": "Matt Might",
+          "title": "HOWTO: Control yourself",
+          "link": "http://matt.might.net/articles/how-to-control-yourself/",
+          "date": "2022-11-01T13:05:08-05:00",
+          "excerpt": "Why is self-control so hard? Even though you have control over what you choose to do, you may find yourself in the puzzling position of regretting the decisions of your prior self. For instance, if you need to lose weight but you bust your calorie budget with that extra piece of cake, you appear to ",
+          "author": ""
+        },
+        {
+          "feed": "Matt Might",
+          "title": "HOWTO: Get tenure",
+          "link": "http://matt.might.net/articles/tenure/",
+          "date": "2015-08-18T10:33:03-06:00",
+          "excerpt": "Even before I got tenure, folks have told me they’re “looking forward to an academic advice post on tenure.” From how to get a Ph.D. to monthly resolutions for grad students , I’ve found it easy to write academic posts on just about every topic. Except this one. I got tenure over a year ago, yet eve",
+          "author": ""
+        },
+        {
+          "feed": "Matt Might",
+          "title": "Counting hash collisions with the birthday paradox",
+          "link": "http://matt.might.net/articles/counting-hash-collisions/",
+          "date": "2015-07-16T23:33:41-04:00",
+          "excerpt": "The birthday paradox observes that in a room of 23 people, the odds that at least two people share a birthday is 50% The same logic that drives matching birthdays also drives the probability that one can find collisions with a hash function. In other words, if you have a uniform hashing function tha",
+          "author": ""
+        }
+      ]
+    },
+    "Simon Willison": {
+      "etag": null,
+      "last_modified": "Sun, 13 Dec 2026 22:16:51 GMT",
+      "articles": [
+        {
+          "feed": "Simon Willison",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "date": "2026-12-13T22:16:51+00:00",
+          "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2",
+          "author": ""
+        },
+        {
+          "feed": "Simon Willison",
+          "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+          "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+          "date": "2026-12-09T04:01:29+00:00",
+          "excerpt": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as ",
+          "author": ""
+        },
+        {
+          "feed": "Simon Willison",
+          "title": "A web app for running live transcription through Cohere Transcribe 2",
+          "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "date": "2026-12-07T21:46:56+00:00",
+          "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new m",
+          "author": ""
+        },
+        {
+          "feed": "Simon Willison",
+          "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+          "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+          "date": "2026-11-29T23:58:09+00:00",
+          "excerpt": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point ",
+          "author": ""
+        },
+        {
+          "feed": "Simon Willison",
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "date": "2026-11-28T17:45:40+00:00",
+          "excerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely",
+          "author": ""
+        },
+        {
+          "feed": "Simon Willison",
+          "title": "Three LLM inflection points in twelve months",
+          "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+          "date": "2026-11-24T23:02:07+00:00",
+          "excerpt": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going to pull out the major",
+          "author": ""
+        },
+        {
+          "feed": "Simon Willison",
+          "title": "Ladybird's first alpha release",
+          "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
+          "date": "2026-11-23T21:46:35+00:00",
+          "excerpt": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Skia for 2D graphics, f",
+          "author": ""
+        },
+        {
+          "feed": "Simon Willison",
+          "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
+          "link": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
+          "date": "2026-11-17T16:48:33+00:00",
+          "excerpt": "Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide . I've released a complete rewrite of Datasette Lite using service workers, and it's now almost indistinguishable from the real server-side application. You can now do all of th",
+          "author": ""
+        },
+        {
+          "feed": "Simon Willison",
+          "title": "Locating the source of a mysterious beep with Claude",
+          "link": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
+          "date": "2026-11-09T23:57:21+00:00",
+          "excerpt": "Our house has a box room, full of boxes that we still haven't unpacked from our last move. A couple of weeks ago something in that room started intermittently beeping . The beeps were far enough apart that standing in the room and trying to determine the source of the noise was frustrating, and I re",
+          "author": ""
+        },
+        {
+          "feed": "Simon Willison",
+          "title": "Hide your slop PR descriptions behind <details><summary>",
+          "link": "https://simonwillison.net/2026/Nov/9/details-summary/",
+          "date": "2026-11-09T04:25:05+00:00",
+          "excerpt": "Most of the changes I make to my projects these days come in the form of PRs opened for me by Claude Code or Codex. The PR is my unit of work - I use them to bundle commits together, iterating on them until a feature is complete, document decisions and then merge the finished result. Today's coding ",
+          "author": ""
+        },
+        {
+          "feed": "Simon Willison",
+          "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+          "link": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
+          "date": "2026-11-03T16:29:48+00:00",
+          "excerpt": "Yesterday's hot paper was Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights by Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab. The paper (OK, the authors classify is as a \"blog post\", but it's paper-shaped) found that frontier models, in particular G",
+          "author": ""
+        },
+        {
+          "feed": "Simon Willison",
+          "title": "The U.S. Census Bureau and “Super Intelligence”",
+          "link": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/",
+          "date": "2026-11-02T13:31:26+00:00",
+          "excerpt": "I was reminded today of AI Adoption Rate Trending Down for Large Companies , a chart produced by Apollo Global Management in September 2025, which appeared to show a slowdown in U.S. corporate AI adoption based on numbers collected by the U.S. Census Bureau. At the time I used that chart to demonstr",
+          "author": ""
+        },
+        {
+          "feed": "Simon Willison",
+          "title": "The October inflection point for vibe game development",
+          "link": "https://simonwillison.net/2026/Oct/28/vibe-game-development/",
+          "date": "2026-10-28T13:55:15+00:00",
+          "excerpt": "I've written before about how November 2025 was an inflection point for coding agents - the point where Opus 4.5 and GPT-5.1 crossed a tipping point that meant their respective coding agents became reliable daily drivers for software engineers. I think we've reached a new inflection point in October",
+          "author": ""
+        },
+        {
+          "feed": "Simon Willison",
+          "title": "Battle Drones - a vibe coded RTS with audio-based multiplayer",
+          "link": "https://simonwillison.net/2026/Oct/20/battledrones/",
+          "date": "2026-10-20T19:34:19+00:00",
+          "excerpt": "My latest vibe coded game experiment is a Command & Conquer style RTS (Real Time Strategy) game called Battle Drones ( play it here ). Unlike my previous experiments , this one is actually fun to play . I'm somewhat embarrassed to admit that I got there by telling Claude to \"Make it a LOT more fun\".",
+          "author": ""
+        },
+        {
+          "feed": "Simon Willison",
+          "title": "Hello Python 3.15, goodbye 3.10, and now I can use 3.11",
+          "link": "https://simonwillison.net/2026/Oct/12/python-3-15/",
+          "date": "2026-10-12T18:15:38+00:00",
+          "excerpt": "Python 3.15 is here ! Here's the essential What's new in Python 3.15 guide, this year curated by 3.14 and 3.15 release manager Hugo van Kemenade. As someone who builds open source software that works in every supported Python version, I get to say goodbye to Python 3.10 and start embracing features ",
+          "author": ""
+        }
+      ]
+    },
+    "Yukta Subramanian": {
+      "etag": null,
+      "last_modified": null,
+      "articles": [
+        {
+          "feed": "Yukta Subramanian",
+          "title": "Cancer is getting on my nerves (literally!)",
+          "link": "https://medium.com/@yukta.subramanian/cancer-is-getting-on-my-nerves-literally-e5a17d74a556?source=rss-65e1393d999d------2",
+          "date": "2026-02-24T19:06:27+00:00",
+          "excerpt": "A sneak peek into cancer neuroscience Cancer has been a mind-boggling problem for clinicians and researchers. The more we study it, the more we realise its complexity. Occasionally, however, we come across revelations and ideas that fundamentally shift the way we view this disease, for example, the ",
+          "author": "Yukta Subramanian"
+        },
+        {
+          "feed": "Yukta Subramanian",
+          "title": "The Tick-Tock Within Us",
+          "link": "https://medium.com/@yukta.subramanian/the-tick-tock-within-us-e31f3ef69ffc?source=rss-65e1393d999d------2",
+          "date": "2025-01-03T15:09:23+00:00",
+          "excerpt": "Where does the biological sense of time come from? Professor Carlos Ibáñez delivering the presentation speech for the 2017 Nobel Prize in Physiology or Medicine at the Stockholm Concert Hall. Copyright © Nobel Media AB 2017, Photo: Pi Frisk “Phileas Fogg, the main character in Jules Verne’s acclaime",
+          "author": "Yukta Subramanian"
+        }
+      ]
+    },
+    "Daniel Stenberg": {
+      "etag": "\"3dc1f10aae3a72cb1c7673c3f81f917c\"",
+      "last_modified": "Wed, 09 Dec 2026 09:44:22 GMT",
+      "articles": [
+        {
+          "feed": "Daniel Stenberg",
+          "title": "curl 8.24.0",
+          "link": "https://daniel.haxx.se/blog/2026/12/09/curl-8-24-0/",
+          "date": "2026-12-09T07:01:21+00:00",
+          "excerpt": "Release presentation Numbers the 278th release 3 changes 56 days (total: 10,985) 448 bugfixes (total: 15,220) 642 commits (total: 40,729) 0 new public libcurl function (total: 100) 0 new curl_easy_setopt() option (total: 312) 0 new curl command line option (total: 278) 150 contributors, 109 new (tot",
+          "author": "Daniel Stenberg"
+        },
+        {
+          "feed": "Daniel Stenberg",
+          "title": "A fellow of the royal engineering academy",
+          "link": "https://daniel.haxx.se/blog/2026/12/08/a-fellow-of-the-royal-engineering-academy/",
+          "date": "2026-12-08T18:05:56+00:00",
+          "excerpt": "I was invited to, and I have accepted, to become a fellow of the Royal Swedish Academy of Engineering Sciences ( IVA ). I was formally nominated back in early October and have now been properly accepted. Publicly announced today. My IVA gold medal This is the same organization that honored me with a",
+          "author": "Daniel Stenberg"
+        },
+        {
+          "feed": "Daniel Stenberg",
+          "title": "curl on OSS-Scanner",
+          "link": "https://daniel.haxx.se/blog/2026/11/18/curl-on-oss-scanner/",
+          "date": "2026-11-18T09:19:33+00:00",
+          "excerpt": "OSS Scanner is a service by Anthropic to scan critical open-source repositories for security vulnerabilities Enrollment curl maintainer Max Dymond submitted pull-request 1191 to OSS-Scanner in the end of October and we were swiftly enrolled into the program. The idea for this service is inspired by ",
+          "author": "Daniel Stenberg"
+        },
+        {
+          "feed": "Daniel Stenberg",
+          "title": "The curl 30 years gource",
+          "link": "https://daniel.haxx.se/blog/2026/11/18/the-curl-30-years-gource/",
+          "date": "2026-11-17T23:19:19+00:00",
+          "excerpt": "In association with curl’s 30 year anniversary, I made another gource video visualizing its development. Unfortunately it doesn’t cover the full 30 years since we only have records from late 1999 until today; but it is still decent. Instead I added a little bonus: I’m doing a voice over comment trac",
+          "author": "Daniel Stenberg"
+        },
+        {
+          "feed": "Daniel Stenberg",
+          "title": "Actual curl rewrites in rust",
+          "link": "https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/",
+          "date": "2026-11-16T23:54:58+00:00",
+          "excerpt": "For a long time we have received repeated requests for, or questions about, a curl rewrite in rust. Often as a joke, but also seriously. A joke from years ago In this modern world of AIs, we have only been waiting for someone to prove it possible and now it seems we don’t have to wait anymore. This ",
+          "author": "Daniel Stenberg"
+        },
+        {
+          "feed": "Daniel Stenberg",
+          "title": "30 years of Internet transfers with curl",
+          "link": "https://daniel.haxx.se/blog/2026/11/11/30-years-of-internet-transfers-with-curl/",
+          "date": "2026-11-10T23:05:57+00:00",
+          "excerpt": "Thirty years ago, on November 11, 1996 the young Brazilian student Rafael Sagula posted the source code for his tiny HTTP download tool online. That was httpget 0.1: a little over 100 lines of C code. Bare bones source code with almost no error checks and limited functionality. httpget When I found ",
+          "author": "Daniel Stenberg"
+        },
+        {
+          "feed": "Daniel Stenberg",
+          "title": "Scrutinize our assessments",
+          "link": "https://daniel.haxx.se/blog/2026/11/03/scrutinize-our-assessments/",
+          "date": "2026-11-03T09:16:17+00:00",
+          "excerpt": "I recently blogged about how the curl project switched to doing all handling of vulnerabilities at severity LOW and MEDIUM in the public . Let me now describe how you can follow along this process and help out. Add your opinions, comments and assessments to help the curl project stay honest, do even",
+          "author": "Daniel Stenberg"
+        },
+        {
+          "feed": "Daniel Stenberg",
+          "title": "“ignore the slop”",
+          "link": "https://daniel.haxx.se/blog/2026/10/22/ignore-the-slop/",
+          "date": "2026-10-22T05:46:34+00:00",
+          "excerpt": "Lots of people who are against the use of AI for all its ethical and inherent issues tell me this. Just ignore it . Don’t let big AI control us. The “slop” they refer to is anything created that involved an AI, and in our case ( the curl project ) it is in particular vulnerability reports. “Ignoring",
+          "author": "Daniel Stenberg"
+        },
+        {
+          "feed": "Daniel Stenberg",
+          "title": "Do minor curl vulnerabilities in the open",
+          "link": "https://daniel.haxx.se/blog/2026/10/20/do-minor-curl-vulnerabilities-in-the-open/",
+          "date": "2026-10-20T06:09:42+00:00",
+          "excerpt": "The curl project has decided to alter its vulnerability disclosure program procedure and starting October 26 2026 , we insist that all vulnerability reports submitted to us that are deemed to be severity LOW or MEDIUM should instead be submitted as issues in our GitHub repository . Only vulnerabilit",
+          "author": "Daniel Stenberg"
+        },
+        {
+          "feed": "Daniel Stenberg",
+          "title": "OSI approved the curl license",
+          "link": "https://daniel.haxx.se/blog/2026/10/15/osi-approved-the-curl-license/",
+          "date": "2026-10-15T17:47:00+00:00",
+          "excerpt": "curl started out GPL licensed, as direct inheritance from its httpget days, but in October 1998 we switched to the Mozilla Public License (MPL). In 2001, we added the MIT license as an additional license to optionally use in addition to MPL. We made curl dual licensed because clearly the MPL license",
+          "author": "Daniel Stenberg"
         }
       ]
     },
@@ -4497,222 +4713,6 @@
           "date": "2022-11-15T02:00:00+00:00",
           "excerpt": "Fueled by the versatility of computer science, @avi_press learned by doing, then started a company to help clear the roadblocks he ran into. Get his full story on The ReadME Project:",
           "author": ""
-        }
-      ]
-    },
-    "Yukta Subramanian": {
-      "etag": null,
-      "last_modified": null,
-      "articles": [
-        {
-          "feed": "Yukta Subramanian",
-          "title": "Cancer is getting on my nerves (literally!)",
-          "link": "https://medium.com/@yukta.subramanian/cancer-is-getting-on-my-nerves-literally-e5a17d74a556?source=rss-65e1393d999d------2",
-          "date": "2026-02-24T19:06:27+00:00",
-          "excerpt": "A sneak peek into cancer neuroscience Cancer has been a mind-boggling problem for clinicians and researchers. The more we study it, the more we realise its complexity. Occasionally, however, we come across revelations and ideas that fundamentally shift the way we view this disease, for example, the ",
-          "author": "Yukta Subramanian"
-        },
-        {
-          "feed": "Yukta Subramanian",
-          "title": "The Tick-Tock Within Us",
-          "link": "https://medium.com/@yukta.subramanian/the-tick-tock-within-us-e31f3ef69ffc?source=rss-65e1393d999d------2",
-          "date": "2025-01-03T15:09:23+00:00",
-          "excerpt": "Where does the biological sense of time come from? Professor Carlos Ibáñez delivering the presentation speech for the 2017 Nobel Prize in Physiology or Medicine at the Stockholm Concert Hall. Copyright © Nobel Media AB 2017, Photo: Pi Frisk “Phileas Fogg, the main character in Jules Verne’s acclaime",
-          "author": "Yukta Subramanian"
-        }
-      ]
-    },
-    "Matt Might": {
-      "etag": "\"6a6d2970-5504\"",
-      "last_modified": "Fri, 31 Jul 2026 23:02:08 GMT",
-      "articles": [
-        {
-          "feed": "Matt Might",
-          "title": "HOWTO: Change your behavior",
-          "link": "http://matt.might.net/articles/how-to-change-your-behavior/",
-          "date": "2024-01-14T12:14:05-06:00",
-          "excerpt": "In theory, behavior change should be easy. At first glance, it seems like you control your behavior. So, if you desire different behavior, why doesn’t your behavior change as instantly as your desire to change it? In short, lasting change of habitual behaviors is a multi-stage process. In 1977, as p",
-          "author": ""
-        },
-        {
-          "feed": "Matt Might",
-          "title": "Hello, Perceptron: An introduction to artificial neural networks",
-          "link": "http://matt.might.net/articles/hello-perceptron/",
-          "date": "2023-05-05T09:05:31-05:00",
-          "excerpt": "Generative AI tools like ChatGPT and Midjournery are able to replicate (and often exceed) human-like performance on tasks like taking exams, generating text and making art. Even to seasoned programmers, their abilities can seem magical. But, obviously, there is no magic. These things are “just” arti",
-          "author": ""
-        },
-        {
-          "feed": "Matt Might",
-          "title": "Make a fun, infinitely replayable game in 5 minutes with GPT-4",
-          "link": "http://matt.might.net/articles/make-a-text-game-with-generative-ai/",
-          "date": "2023-04-01T10:48:44-05:00",
-          "excerpt": "Compared to prior versions, GPT-4 is more capable at writing fiction. Combined with its advances in reasoning, this allows it to maintain a consistent state in a fictional universe as it emulates a text-based adventure game like the classic Zork. In this article, I’ll explain how to convert GPT-4 in",
-          "author": ""
-        },
-        {
-          "feed": "Matt Might",
-          "title": "12 resolutions for programmers",
-          "link": "http://matt.might.net/articles/programmers-resolutions/",
-          "date": "2012-01-03T08:06:54-07:00",
-          "excerpt": "It’s important for programmers to continuously challenge themselves in order to avoid creative and technical stagnation. In the spirit of the new year, back in 2012, I compiled twelve month-sized resolutions to help avoid that stagnation. I’ve updated that list for 2023. Each month is an annually re",
-          "author": ""
-        },
-        {
-          "feed": "Matt Might",
-          "title": "26 programming languages in 25 days, Part 2: Reflections on language design",
-          "link": "http://matt.might.net/articles/26-languages-part2/",
-          "date": "2022-12-31T12:36:56-07:00",
-          "excerpt": "I recently wrote about completing Advent of Code 2022 using a different programming language (or two) every day for 25 days. That note focused on the strategy, tactics and logistics involved in using 26 languages in 25 days without saying much about the languages or the experience itself. Using so m",
-          "author": ""
-        },
-        {
-          "feed": "Matt Might",
-          "title": "26 programming languages in 25 days, Part 1: Strategy, tactics and logistics",
-          "link": "http://matt.might.net/articles/26-languages-part1/",
-          "date": "2022-12-27T16:28:42-07:00",
-          "excerpt": "Since making a sudden leap from computer science to academic medicine about seven years ago, I haven’t programmed as much. I love what I do in medicine and biology, and I love helping patients. But, I have missed programming – and programming languages. Then I came across the Advent of Code on Masto",
-          "author": ""
-        },
-        {
-          "feed": "Matt Might",
-          "title": "HOWTO: Avoid temptation -- why avoiding temptation is harder than you think",
-          "link": "http://matt.might.net/articles/how-to-avoid-temptation/",
-          "date": "2022-11-28T06:16:39-06:00",
-          "excerpt": "The ability to avoid temptation is a modern superpower. With temptation ubiquitous, avoiding it is essential in fighting procrastination; keeping finances healthy; managing diet and weight; boosting productivity; and maintaining healthy relationships. Avoiding temptation hard because before you are ",
-          "author": ""
-        },
-        {
-          "feed": "Matt Might",
-          "title": "HOWTO: Control yourself",
-          "link": "http://matt.might.net/articles/how-to-control-yourself/",
-          "date": "2022-11-01T13:05:08-05:00",
-          "excerpt": "Why is self-control so hard? Even though you have control over what you choose to do, you may find yourself in the puzzling position of regretting the decisions of your prior self. For instance, if you need to lose weight but you bust your calorie budget with that extra piece of cake, you appear to ",
-          "author": ""
-        },
-        {
-          "feed": "Matt Might",
-          "title": "HOWTO: Get tenure",
-          "link": "http://matt.might.net/articles/tenure/",
-          "date": "2015-08-18T10:33:03-06:00",
-          "excerpt": "Even before I got tenure, folks have told me they’re “looking forward to an academic advice post on tenure.” From how to get a Ph.D. to monthly resolutions for grad students , I’ve found it easy to write academic posts on just about every topic. Except this one. I got tenure over a year ago, yet eve",
-          "author": ""
-        },
-        {
-          "feed": "Matt Might",
-          "title": "Counting hash collisions with the birthday paradox",
-          "link": "http://matt.might.net/articles/counting-hash-collisions/",
-          "date": "2015-07-16T23:33:41-04:00",
-          "excerpt": "The birthday paradox observes that in a room of 23 people, the odds that at least two people share a birthday is 50% The same logic that drives matching birthdays also drives the probability that one can find collisions with a hash function. In other words, if you have a uniform hashing function tha",
-          "author": ""
-        }
-      ]
-    },
-    "Mike Hicks": {
-      "etag": "\"6b200b63-b0f\"",
-      "last_modified": "Mon, 14 Dec 2026 15:29:39 GMT",
-      "articles": [
-        {
-          "feed": "Mike Hicks",
-          "title": "Beyond Penetrate-and-Patch",
-          "link": "https://mhicks.me/blog/beyond-penetrate-and-patch/",
-          "date": "2026-05-05T00:00:00+00:00",
-          "excerpt": "In April, Anthropic announced Claude Mythos Preview alongside Project Glasswing, reporting that the model had identified thousands of high-severity zero-day vulnerabilities across every major operating system and web browser, including a 27-year-old bug in OpenBSD. 1 Days later, Mozilla announced pa",
-          "author": ""
-        },
-        {
-          "feed": "Mike Hicks",
-          "title": "Hello, World: A New Blog",
-          "link": "https://mhicks.me/blog/hello-world/",
-          "date": "2026-03-12T00:00:00+00:00",
-          "excerpt": "Welcome to my blog. After years of inactivity on the blogging front, I feel I have the time and energy to start writing again. The PL Enthusiast will remain where it is, and new thoughts will show up here. What to expect I plan to write about topics I think about in my research and teaching.",
-          "author": ""
-        }
-      ]
-    },
-    "Daniel Stenberg": {
-      "etag": "\"3dc1f10aae3a72cb1c7673c3f81f917c\"",
-      "last_modified": "Wed, 09 Dec 2026 09:44:22 GMT",
-      "articles": [
-        {
-          "feed": "Daniel Stenberg",
-          "title": "curl 8.24.0",
-          "link": "https://daniel.haxx.se/blog/2026/12/09/curl-8-24-0/",
-          "date": "2026-12-09T07:01:21+00:00",
-          "excerpt": "Release presentation Numbers the 278th release 3 changes 56 days (total: 10,985) 448 bugfixes (total: 15,220) 642 commits (total: 40,729) 0 new public libcurl function (total: 100) 0 new curl_easy_setopt() option (total: 312) 0 new curl command line option (total: 278) 150 contributors, 109 new (tot",
-          "author": "Daniel Stenberg"
-        },
-        {
-          "feed": "Daniel Stenberg",
-          "title": "A fellow of the royal engineering academy",
-          "link": "https://daniel.haxx.se/blog/2026/12/08/a-fellow-of-the-royal-engineering-academy/",
-          "date": "2026-12-08T18:05:56+00:00",
-          "excerpt": "I was invited to, and I have accepted, to become a fellow of the Royal Swedish Academy of Engineering Sciences ( IVA ). I was formally nominated back in early October and have now been properly accepted. Publicly announced today. My IVA gold medal This is the same organization that honored me with a",
-          "author": "Daniel Stenberg"
-        },
-        {
-          "feed": "Daniel Stenberg",
-          "title": "curl on OSS-Scanner",
-          "link": "https://daniel.haxx.se/blog/2026/11/18/curl-on-oss-scanner/",
-          "date": "2026-11-18T09:19:33+00:00",
-          "excerpt": "OSS Scanner is a service by Anthropic to scan critical open-source repositories for security vulnerabilities Enrollment curl maintainer Max Dymond submitted pull-request 1191 to OSS-Scanner in the end of October and we were swiftly enrolled into the program. The idea for this service is inspired by ",
-          "author": "Daniel Stenberg"
-        },
-        {
-          "feed": "Daniel Stenberg",
-          "title": "The curl 30 years gource",
-          "link": "https://daniel.haxx.se/blog/2026/11/18/the-curl-30-years-gource/",
-          "date": "2026-11-17T23:19:19+00:00",
-          "excerpt": "In association with curl’s 30 year anniversary, I made another gource video visualizing its development. Unfortunately it doesn’t cover the full 30 years since we only have records from late 1999 until today; but it is still decent. Instead I added a little bonus: I’m doing a voice over comment trac",
-          "author": "Daniel Stenberg"
-        },
-        {
-          "feed": "Daniel Stenberg",
-          "title": "Actual curl rewrites in rust",
-          "link": "https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/",
-          "date": "2026-11-16T23:54:58+00:00",
-          "excerpt": "For a long time we have received repeated requests for, or questions about, a curl rewrite in rust. Often as a joke, but also seriously. A joke from years ago In this modern world of AIs, we have only been waiting for someone to prove it possible and now it seems we don’t have to wait anymore. This ",
-          "author": "Daniel Stenberg"
-        },
-        {
-          "feed": "Daniel Stenberg",
-          "title": "30 years of Internet transfers with curl",
-          "link": "https://daniel.haxx.se/blog/2026/11/11/30-years-of-internet-transfers-with-curl/",
-          "date": "2026-11-10T23:05:57+00:00",
-          "excerpt": "Thirty years ago, on November 11, 1996 the young Brazilian student Rafael Sagula posted the source code for his tiny HTTP download tool online. That was httpget 0.1: a little over 100 lines of C code. Bare bones source code with almost no error checks and limited functionality. httpget When I found ",
-          "author": "Daniel Stenberg"
-        },
-        {
-          "feed": "Daniel Stenberg",
-          "title": "Scrutinize our assessments",
-          "link": "https://daniel.haxx.se/blog/2026/11/03/scrutinize-our-assessments/",
-          "date": "2026-11-03T09:16:17+00:00",
-          "excerpt": "I recently blogged about how the curl project switched to doing all handling of vulnerabilities at severity LOW and MEDIUM in the public . Let me now describe how you can follow along this process and help out. Add your opinions, comments and assessments to help the curl project stay honest, do even",
-          "author": "Daniel Stenberg"
-        },
-        {
-          "feed": "Daniel Stenberg",
-          "title": "“ignore the slop”",
-          "link": "https://daniel.haxx.se/blog/2026/10/22/ignore-the-slop/",
-          "date": "2026-10-22T05:46:34+00:00",
-          "excerpt": "Lots of people who are against the use of AI for all its ethical and inherent issues tell me this. Just ignore it . Don’t let big AI control us. The “slop” they refer to is anything created that involved an AI, and in our case ( the curl project ) it is in particular vulnerability reports. “Ignoring",
-          "author": "Daniel Stenberg"
-        },
-        {
-          "feed": "Daniel Stenberg",
-          "title": "Do minor curl vulnerabilities in the open",
-          "link": "https://daniel.haxx.se/blog/2026/10/20/do-minor-curl-vulnerabilities-in-the-open/",
-          "date": "2026-10-20T06:09:42+00:00",
-          "excerpt": "The curl project has decided to alter its vulnerability disclosure program procedure and starting October 26 2026 , we insist that all vulnerability reports submitted to us that are deemed to be severity LOW or MEDIUM should instead be submitted as issues in our GitHub repository . Only vulnerabilit",
-          "author": "Daniel Stenberg"
-        },
-        {
-          "feed": "Daniel Stenberg",
-          "title": "OSI approved the curl license",
-          "link": "https://daniel.haxx.se/blog/2026/10/15/osi-approved-the-curl-license/",
-          "date": "2026-10-15T17:47:00+00:00",
-          "excerpt": "curl started out GPL licensed, as direct inheritance from its httpget days, but in October 1998 we switched to the Mozilla Public License (MPL). In 2001, we added the MIT license as an additional license to optionally use in addition to MPL. We made curl dual licensed because clearly the MPL license",
-          "author": "Daniel Stenberg"
         }
       ]
     }
